@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>뷰티블라썸 Reddit GEO 운영 기획안</title>
+<meta name="description" content="영어권 외국인 환자 인지도와 AI 검색 브랜드 언급을 목표로 하는 Reddit 3개월 운영 기획안. 서브레딧 28곳 규정, 경쟁 병원 계정 138건, AI 검색 20회 실측 기반.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="뷰티블라썸 Reddit GEO 운영 기획안">
+<meta property="og:description" content="서브레딧 28곳 규정, 경쟁 병원 계정 138건, AI 검색 20회 실측을 근거로 한 3개월 자체 운영 계획">
+<meta property="og:locale" content="ko_KR">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --ink:#1c1b1a; --sub:#6b6560; --line:#e6e1db; --bg:#fbf9f7;
+  --pink:#e4a0a8; --pink-bg:#fdf3f4; --deep:#2f2a28;
+  --ok:#3f7d58; --warn:#c2703a; --bad:#b8484e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.75;
+  font-size:15px; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:940px;margin:0 auto;padding:0 28px 100px}
+
+/* header */
+header{padding:72px 0 44px;border-bottom:2px solid var(--deep);margin-bottom:56px}
+.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--pink);font-weight:700;margin-bottom:18px}
+h1{font-size:38px;line-height:1.3;font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.lede{font-size:16px;color:var(--sub);max-width:640px}
+.meta{margin-top:28px;display:flex;gap:28px;flex-wrap:wrap;font-size:13px;color:var(--sub)}
+.meta b{color:var(--ink);font-weight:600}
+
+/* sections */
+section{margin-bottom:64px;scroll-margin-top:20px}
+h2{
+  font-size:13px;letter-spacing:.14em;font-weight:700;color:#fff;
+  background:var(--deep);display:inline-block;padding:7px 16px;border-radius:3px;margin-bottom:26px;
+}
+h3{font-size:19px;font-weight:700;margin:36px 0 14px;letter-spacing:-.01em}
+h3:first-of-type{margin-top:0}
+h4{font-size:15px;font-weight:700;margin:24px 0 10px;color:var(--deep)}
+p{margin-bottom:14px}
+p.note{font-size:13.5px;color:var(--sub)}
+
+/* toc */
+.toc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 26px;margin-bottom:56px}
+.toc-t{font-size:12px;letter-spacing:.12em;color:var(--sub);font-weight:700;margin-bottom:14px}
+.toc ol{list-style:none;counter-reset:t;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px}
+.toc li{counter-increment:t;font-size:14px}
+.toc li::before{content:counter(t,decimal-leading-zero);color:var(--pink);font-weight:700;margin-right:10px}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+.toc a:hover{border-bottom-color:var(--pink)}
+
+/* decision banner */
+.decision{
+  margin-top:30px;background:var(--deep);color:#fff;border-radius:8px;padding:20px 24px;
+}
+.decision .d-lbl{font-size:11px;letter-spacing:.14em;font-weight:700;color:var(--pink);margin-bottom:8px}
+.decision p{margin:0;font-size:15px;line-height:1.7;color:#f3efeb}
+.decision b{color:#fff;font-weight:700}
+
+/* answer box */
+.answer{
+  background:var(--pink-bg);border-left:4px solid var(--pink);
+  padding:18px 22px;border-radius:0 6px 6px 0;margin:0 0 28px;
+}
+.answer .lbl{font-size:11px;letter-spacing:.12em;font-weight:700;color:var(--pink);margin-bottom:7px}
+.answer p{margin:0;font-size:15.5px;font-weight:500}
+
+/* table */
+.tw{overflow-x:auto;margin:18px 0 24px;border:1px solid var(--line);border-radius:8px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{
+  background:#f4f0ec;text-align:left;padding:12px 14px;font-weight:700;
+  font-size:12px;letter-spacing:.04em;color:var(--deep);border-bottom:1px solid var(--line);white-space:nowrap;
+}
+td{padding:12px 14px;border-bottom:1px solid #f0ece7;vertical-align:top}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fdfbf9}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.t-ok{background:#e8f2ec;color:var(--ok)}
+.t-warn{background:#fbefe6;color:var(--warn)}
+.t-bad{background:#fbeaeb;color:var(--bad)}
+.t-neu{background:#eeeae6;color:var(--sub)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin:20px 0 26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.card .k{font-size:11px;letter-spacing:.1em;color:var(--sub);font-weight:700;margin-bottom:8px}
+.card .v{font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.card .v small{font-size:14px;font-weight:600;color:var(--sub)}
+.card .d{font-size:12.5px;color:var(--sub);margin-top:7px;line-height:1.55}
+
+/* timeline */
+.tl{border-left:2px solid var(--line);margin:24px 0 24px 8px;padding-left:0}
+.tl-i{position:relative;padding:0 0 26px 26px}
+.tl-i::before{
+  content:'';position:absolute;left:-7px;top:5px;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:2px solid var(--pink);
+}
+.tl-i:last-child{padding-bottom:0}
+.tl-w{font-size:11px;letter-spacing:.1em;font-weight:700;color:var(--pink);margin-bottom:5px}
+.tl-t{font-size:16px;font-weight:700;margin-bottom:7px}
+.tl-d{font-size:13.5px;color:var(--sub)}
+.tl-d ul{margin:7px 0 0 17px}
+.tl-d li{margin-bottom:3px}
+
+/* do / dont */
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 26px}
+.dd-b{border-radius:8px;padding:18px 20px;border:1px solid var(--line);background:#fff}
+.dd-b.do{border-top:3px solid var(--ok)}
+.dd-b.dont{border-top:3px solid var(--bad)}
+.dd-h{font-size:13px;font-weight:700;margin-bottom:12px;letter-spacing:.02em}
+.dd-b.do .dd-h{color:var(--ok)}
+.dd-b.dont .dd-h{color:var(--bad)}
+.dd-b ul{list-style:none}
+.dd-b li{font-size:13.5px;padding:5px 0 5px 18px;position:relative;line-height:1.6}
+.dd-b li::before{position:absolute;left:0;top:5px;font-weight:700}
+.dd-b.do li::before{content:'✓';color:var(--ok)}
+.dd-b.dont li::before{content:'✕';color:var(--bad)}
+
+/* callout */
+.call{background:#fff;border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0}
+.call .h{font-size:13px;font-weight:700;color:var(--warn);margin-bottom:6px}
+.call p{font-size:13.5px;margin:0;color:var(--sub)}
+.call p+p{margin-top:8px}
+
+/* quote */
+blockquote{
+  background:#fff;border:1px solid var(--line);border-radius:8px;
+  padding:16px 20px;margin:16px 0;font-size:13.5px;color:var(--sub);
+}
+blockquote .src{display:block;margin-top:8px;font-size:12px;color:#9a938d}
+
+/* sample post */
+.sample{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:18px 0 26px}
+.sample-h{background:#f4f0ec;padding:9px 18px;font-size:11.5px;color:var(--sub);font-weight:600;border-bottom:1px solid var(--line)}
+.sample-b{padding:20px 22px;font-size:13.5px;line-height:1.7}
+.sample-b .t{font-weight:700;font-size:15px;margin-bottom:12px;color:var(--deep)}
+.sample-b table{font-size:13px;margin:10px 0}
+.sample-b .disc{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--sub);font-style:italic}
+
+/* ===== tabs ===== */
+.tabs{margin:24px 0 30px}
+.tab-bar{display:flex;gap:6px;border-bottom:2px solid var(--line);margin-bottom:0}
+.tab{
+  font-family:inherit;background:none;border:none;cursor:pointer;
+  padding:13px 20px 12px;font-size:14.5px;font-weight:600;color:var(--sub);
+  border-bottom:3px solid transparent;margin-bottom:-2px;transition:.15s;
+  display:flex;flex-direction:column;gap:3px;align-items:flex-start;line-height:1.3;
+}
+.tab .tn{font-size:10.5px;letter-spacing:.12em;font-weight:700;color:#bdb5ae}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--ink);border-bottom-color:var(--pink)}
+.tab.active .tn{color:var(--pink)}
+.panel{display:none;padding-top:24px;animation:fade .2s ease}
+.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.p-q{font-size:15px;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opt{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px;position:relative}
+.opt.rec{border-color:var(--pink);box-shadow:0 2px 10px rgba(228,160,168,.13)}
+.o-badge{
+  position:absolute;top:-10px;right:16px;background:var(--pink);color:#fff;
+  font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:3px 10px;border-radius:20px;
+}
+.o-t{font-size:16px;font-weight:700;margin-bottom:5px;letter-spacing:-.01em;word-break:break-all}
+.o-s{font-size:12.5px;color:var(--sub);margin-bottom:12px;line-height:1.5}
+.o-m{display:flex;gap:8px;align-items:baseline;background:var(--pink-bg);border-radius:5px;padding:8px 11px;margin-bottom:14px}
+.o-m-k{font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--pink);white-space:nowrap}
+.o-m-v{font-size:12.5px;font-weight:600;color:var(--deep)}
+.pc-h{font-size:11.5px;font-weight:700;letter-spacing:.06em;margin:12px 0 6px}
+.pc-h:first-child{margin-top:0}
+.pc-h.good{color:var(--ok)}
+.pc-h.bad{color:var(--bad)}
+.pc ul{list-style:none}
+.pc li{font-size:13px;line-height:1.6;padding:3px 0 3px 15px;position:relative;color:#4a4540}
+.pc li::before{position:absolute;left:0;top:3px;font-weight:700;font-size:12px}
+.pc-h.good ~ ul li::before{content:'+';color:var(--ok)}
+.pc-h.bad ~ ul li::before{content:'\2212';color:var(--bad)}
+.opt-note{
+  margin-top:16px;background:#f4f0ec;border-radius:6px;padding:13px 17px;
+  font-size:13px;color:var(--sub);line-height:1.65;
+}
+
+/* ===== diagrams ===== */
+.viz{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px 28px;margin:22px 0 26px}
+.viz-t{font-size:12px;letter-spacing:.1em;font-weight:700;color:var(--sub);margin-bottom:20px;text-align:center}
+
+/* funnel */
+.fun{display:grid;grid-template-columns:1fr auto 1fr;gap:0 18px;align-items:start}
+.fun-col{display:flex;flex-direction:column;gap:9px}
+.fun-h{font-size:12.5px;font-weight:700;text-align:center;padding-bottom:9px;margin-bottom:3px;border-bottom:2px solid}
+.fun-h.ok{color:var(--ok);border-color:#cfe3d7}
+.fun-h.no{color:var(--bad);border-color:#f0d4d6}
+.step{border-radius:7px;padding:11px 14px;font-size:13px;line-height:1.45;text-align:center;border:1px solid}
+.step.ok{background:#f2f8f4;border-color:#d8e9de;color:#2c5c40}
+.step.no{background:#fbf4f4;border-color:#f0dcdd;color:#8d4448}
+.step.dim{background:#f7f5f3;border-color:var(--line);color:#a49c95}
+.step b{display:block;font-size:13.5px;margin-bottom:2px;color:inherit}
+.step small{font-size:11.5px;opacity:.85}
+.arr{text-align:center;font-size:15px;color:#c9c1ba;line-height:1;margin:-3px 0}
+.fun-div{width:1px;background:var(--line);align-self:stretch}
+.fun-end{border-radius:7px;padding:12px;text-align:center;font-size:13px;font-weight:700}
+.fun-end.ok{background:var(--ok);color:#fff}
+.fun-end.no{background:#eeeae6;color:#9a938d}
+
+/* positioning map */
+.map{position:relative;height:330px;margin:8px 0 6px;border-left:2px solid var(--line);border-bottom:2px solid var(--line)}
+.map-y{position:absolute;left:-14px;top:-6px;transform:translateX(-100%);font-size:11.5px;font-weight:700;color:var(--sub);white-space:nowrap}
+.map-y2{position:absolute;left:-14px;bottom:-6px;transform:translateX(-100%);font-size:11.5px;font-weight:700;color:var(--sub);white-space:nowrap}
+.map-x{position:absolute;right:0;bottom:-26px;font-size:11.5px;font-weight:700;color:var(--sub)}
+.map-x2{position:absolute;left:0;bottom:-26px;font-size:11.5px;font-weight:700;color:var(--sub)}
+.dot{position:absolute;transform:translate(-50%,-50%);font-size:12px;white-space:nowrap}
+.dot span{background:#f0ece7;color:var(--sub);padding:4px 10px;border-radius:20px;border:1px solid var(--line);display:inline-block}
+.dot.us span{background:var(--pink);color:#fff;border-color:var(--pink);font-weight:700;box-shadow:0 3px 12px rgba(228,160,168,.4)}
+.zone{position:absolute;border:1.5px dashed var(--pink);border-radius:12px;background:rgba(228,160,168,.07)}
+.zone-l{position:absolute;font-size:11px;font-weight:700;color:var(--pink);letter-spacing:.04em}
+
+/* cost timeline */
+.cost{display:flex;flex-direction:column;gap:14px}
+.cost-row{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center}
+.cost-lbl{font-size:12.5px;font-weight:700;text-align:right;line-height:1.4}
+.cost-lbl small{display:block;font-size:11px;font-weight:600;color:var(--sub);margin-top:2px}
+.bars{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.bar{height:38px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;text-align:center;line-height:1.25;padding:0 4px}
+.bar.pay{background:#f3d9db;color:#8d4448}
+.bar.own{background:#e3ecdf;color:#3f6b4c}
+.bar.none{background:#f4f0ec;color:#b3aba4}
+.bar.asset{background:var(--deep);color:#fff}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-left:132px;margin-top:7px}
+.months span{font-size:10.5px;color:var(--sub);text-align:center;font-weight:600}
+
+/* judgement */
+.judge{background:var(--deep);border-radius:10px;padding:28px 30px;margin:24px 0 26px;color:#f3efeb}
+.judge-l{font-size:11px;letter-spacing:.14em;font-weight:700;color:var(--pink);margin-bottom:14px}
+.judge-q{font-size:19px;font-weight:700;line-height:1.55;color:#fff;margin-bottom:20px;letter-spacing:-.01em}
+.judge-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:18px}
+.judge-i{background:rgba(255,255,255,.07);border-radius:7px;padding:15px 17px}
+.judge-i .n{font-size:10.5px;font-weight:700;color:var(--pink);letter-spacing:.1em;margin-bottom:7px}
+.judge-i .t{font-size:14px;font-weight:700;color:#fff;margin-bottom:6px;line-height:1.4}
+.judge-i .d{font-size:12.5px;line-height:1.6;color:#cfc8c2}
+
+ul.plain{list-style:none;margin:10px 0 18px}
+ul.plain li{padding:5px 0 5px 20px;position:relative;font-size:14px}
+ul.plain li::before{content:'—';position:absolute;left:0;color:var(--pink)}
+
+footer{border-top:1px solid var(--line);padding-top:26px;font-size:12.5px;color:var(--sub)}
+footer b{color:var(--ink)}
+
+@media(max-width:700px){
+  h1{font-size:28px}
+  .toc ol{grid-template-columns:1fr}
+  .dd{grid-template-columns:1fr}
+  .opts,.opts.three{grid-template-columns:1fr}
+  .fun{grid-template-columns:1fr}
+  .fun-div{display:none}
+  .wrap{padding:0 18px 70px}
+}
+@media print{
+  body{background:#fff}
+  section{page-break-inside:avoid}
+  .toc{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">BEAUTY BLOSSOM CLINIC · REDDIT GEO</div>
+  <h1>Reddit 기반 해외 환자 인지도<br>및 AI 검색 노출 기획안</h1>
+  <p class="lede">영어권 외국인 환자 인지도 확보와 AI 검색(ChatGPT·Perplexity·Google AI) 브랜드 언급을 목표로 하는 Reddit 운영 계획입니다. 사전 진단에서 확인한 실측 데이터를 근거로 작성했습니다.</p>
+  <div class="meta">
+    <span><b>작성일</b> 2026년 9월 21일</span>
+    <span><b>대상</b> 뷰티블라썸의원 (서울 마포구 홍대·합정)</span>
+    <span><b>기간</b> 3개월 (12주) 자체 운영</span>
+    <span><b>조사 범위</b> 서브레딧 28곳 · 계정 30건 · AI 실측 20회</span>
+  </div>
+  <div class="decision">
+    <div class="d-lbl">확정 방침</div>
+    <p>대행사에 월 단위 비용을 투입하는 방식 대신, <b>3개월간 자체 계정을 직접 육성</b>합니다. 대행사는 자체 계정이 자리를 잡은 이후 필요한 시점에 <b>건별 발주</b>로 활용합니다.</p>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="toc-t">목차</div>
+  <ol>
+    <li><a href="#s1">현황 진단</a></li>
+    <li><a href="#s2">서브레딧 지형</a></li>
+    <li><a href="#s3">경쟁 병원 운영 실태</a></li>
+    <li><a href="#s4">전략 방향</a></li>
+    <li><a href="#s5">3개월 실행 계획</a></li>
+    <li><a href="#s6">콘텐츠 원칙</a></li>
+    <li><a href="#s7">리스크 관리</a></li>
+    <li><a href="#s8">성과 측정</a></li>
+    <li><a href="#s9">역할 분담과 대행사 활용</a></li>
+    <li><a href="#s10">선행 과제</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<section id="s1">
+  <h2>01 · 현황 진단</h2>
+
+  <div class="answer">
+    <div class="lbl">한 줄 요약</div>
+    <p>뷰티블라썸은 Reddit에서 이미 긍정적으로 언급되고 있으나, AI 검색에서는 브랜드명을 직접 물을 때만 등장합니다. 일반 추천 질문에서는 전혀 노출되지 않습니다.</p>
+  </div>
+
+  <h3>AI 검색 기준점 실측</h3>
+  <p>프롬프트 10개를 Perplexity와 Google AI Mode 두 엔진에 각각 질의해 총 20회를 측정했습니다.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="k">브랜드 언급률</div>
+      <div class="v">15<small>%</small></div>
+      <div class="d">20회 중 3회. 브랜드명 직접 검색 2회, "Sofwave 홍대" 1회</div>
+    </div>
+    <div class="card">
+      <div class="k">Reddit 인용률</div>
+      <div class="v">25<small>%</small></div>
+      <div class="d">20회 중 5회. 인용된 스레드 중 뷰티블라썸 관련은 0건</div>
+    </div>
+    <div class="card">
+      <div class="k">일반 추천 질문 노출</div>
+      <div class="v">0<small>회</small></div>
+      <div class="d">"서울 최고 피부과", 강남, 리쥬란, 울쎄라, 가격 질문 전부 미노출</div>
+    </div>
+    <div class="card">
+      <div class="k">기존 언급 스레드</div>
+      <div class="v">9<small>건</small></div>
+      <div class="d">전부 중립~긍정. 부정 언급 없음</div>
+    </div>
+  </div>
+
+  <h4>결정적 신호 두 가지</h4>
+  <ul class="plain">
+    <li><b>기회</b> — "Sofwave를 서울 어디서 받나" 질문에서 Google AI가 뷰티블라썸을 홍대·합정 1순위로 직접 지목했습니다. 특정 시술과 지역 조합에서는 이미 인식되고 있습니다.</li>
+    <li><b>공백</b> — 반대로 "홍대 클리닉 가격" 질문에서는 Forena, Toxnfill, Cellin만 나오고 뷰티블라썸은 빠졌습니다. 지리적으로 가장 적합한 질문인데도 노출되지 않았습니다.</li>
+  </ul>
+
+  <h3>기존 언급의 내용</h3>
+  <p>Reddit에 남아 있는 뷰티블라썸 언급 9건을 전수 확인한 결과, 반복되는 표현이 일정합니다.</p>
+
+  <blockquote>
+    "원장 2인이 1:1로 케어 — 일반적인 고회전 클리닉과 달리 개인 맞춤"
+    <span class="src">r/KoreaSeoulBeauty, Creatrip 공식계정 추천 목록 (업보트 45)</span>
+  </blockquote>
+  <blockquote>
+    "의사가 시술 내내 세심하고 안심시켜 줬다. 통역사도 훌륭했다. Potenza + Pico + 연어DNA + Juvelook 총 72만원"
+    <span class="src">r/KoreaTravelBeauty, 실제 방문자 후기 (2026-04)</span>
+  </blockquote>
+  <blockquote>
+    "AI 피부분석 + 1:1 의사 상담이 큰 차이를 만들었다. 다운타임 없는 시술을 원했는데 정확히 맞춰줬다"
+    <span class="src">r/koreatravel, 11일 여행기 (업보트 95, 댓글 27)</span>
+  </blockquote>
+
+  <p class="note">즉 <b>"1:1 진료 · 통역 · 업셀링 없음 · AI 피부분석"</b>이라는 포지션이 이미 외부에서 형성돼 있습니다. 새로 만들 필요 없이 이를 확장하는 것이 효율적입니다.</p>
+</section>
+
+<!-- 2 -->
+<section id="s2">
+  <h2>02 · 서브레딧 지형</h2>
+
+  <div class="answer">
+    <div class="lbl">핵심</div>
+    <p>큰 커뮤니티일수록 클리닉 계정을 금지합니다. 게시가 가능한 곳은 4곳뿐이며, 나머지는 댓글로만 참여할 수 있습니다.</p>
+  </div>
+
+  <h3>클리닉 공식계정 게시가 허용되는 곳</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>서브레딧</th><th class="num">구독자</th><th>조건</th><th>사진</th><th>우선순위</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>r/KoreaSeoulBeauty</b></td><td class="num">32,303</td>
+          <td>소속 공개 필수 · 소개글 1회 · 정보성 글 5일에 1회 · 프로필에 소개글 고정</td>
+          <td>가능 (보정 금지)</td>
+          <td><span class="tag t-ok">1순위</span></td>
+        </tr>
+        <tr>
+          <td><b>r/SeoulPlasticSurgery</b></td><td class="num">23,821</td>
+          <td>클리닉 직원은 모더레이터 사전 인증 필수 · 리뷰는 의사·가격·시술·날짜·사진 형식</td>
+          <td>가능</td>
+          <td><span class="tag t-ok">2순위</span></td>
+        </tr>
+        <tr>
+          <td>r/PlasticSurgery</td><td class="num">378,726</td>
+          <td>주 1회 · 제목에 클리닉 게시임을 명시</td>
+          <td>가능 (NSFW 태그)</td>
+          <td><span class="tag t-warn">시험</span></td>
+        </tr>
+        <tr>
+          <td>r/beautytalkph</td><td class="num">667,245</td>
+          <td>주 2회 이하 · 전체 활동의 10% 이하 · 서브 카르마 15 필요</td>
+          <td>가능</td>
+          <td><span class="tag t-warn">시험</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>클리닉 계정 금지 — 댓글로만 참여</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>서브레딧</th><th class="num">구독자</th><th>규정</th><th>비고</th></tr></thead>
+      <tbody>
+        <tr><td>r/SkincareAddiction</td><td class="num">5,023,230</td><td>브랜드 제휴 계정 게시 전면 금지</td><td><span class="tag t-bad">진입 불가</span></td></tr>
+        <tr><td>r/AsianBeauty</td><td class="num">3,816,010</td><td>기업 참여 전면 금지 · 위반 시 공개 블랙리스트 등재</td><td><span class="tag t-bad">진입 불가</span></td></tr>
+        <tr><td>r/30PlusSkinCare</td><td class="num">2,447,562</td><td>미용 서비스 자기홍보 금지</td><td>모니터링</td></tr>
+        <tr><td>r/KoreanBeauty</td><td class="num">376,302</td><td>홍보 금지 · 텍스트 글만 가능</td><td>댓글 활용</td></tr>
+        <tr><td>r/koreatravel</td><td class="num">227,555</td><td>홍보·설문 금지 · 뷰티 글은 전용 서브로 이동</td><td>댓글 활용</td></tr>
+        <tr><td>r/KoreaTravelBeauty</td><td class="num">6,284</td><td>"No Clinics, No Staff, No Promoters, No Agencies, No Exceptions"</td><td>후기 유도</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="call">
+    <div class="h">주목할 점</div>
+    <p>뷰티블라썸 언급 9건 중 5건이 r/KoreaTravelBeauty에 있습니다. 클리닉 진입이 가장 엄격히 금지된 곳에서 가장 많이 언급되고 있다는 뜻입니다. 이 채널은 게시가 아니라 <b>실제 방문 환자의 자발적 후기</b>로만 접근할 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="s3">
+  <h2>03 · 경쟁 병원 운영 실태</h2>
+
+  <p>피부과·성형외과 서브레딧 13곳의 최근 1년 게시자를 전수 조사해 138명 중 반복 게시자를 분류했습니다.</p>
+
+  <h3>운영 유형 5가지</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>유형</th><th>사례</th><th class="num">글당 평균 업보트</th><th>특징</th><th>평가</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>의사 실명 계정</b></td>
+          <td>u/DrBovenziDenver (미국)</td>
+          <td class="num">399</td>
+          <td>전후 사진 + 1,400~2,600자 수술 판단 해설. 계정명에 의사명·지역 명시</td>
+          <td><span class="tag t-ok">최고 효율</span></td>
+        </tr>
+        <tr>
+          <td>의사 실명 계정 (한국)</td>
+          <td>u/DrJunyoungKim<br>u/DRYONGWOOKIM</td>
+          <td class="num">31~38</td>
+          <td>2026년 4~5월 진입. 미국 모델을 그대로 복제. 매 글에 병원명 명시</td>
+          <td><span class="tag t-ok">추격 중</span></td>
+        </tr>
+        <tr>
+          <td>병원 계정</td>
+          <td>u/Geunal_PS<br>u/SeyeClinic-Seoul</td>
+          <td class="num">9</td>
+          <td>40일간 53건 등 고속 게시. 같은 글을 3~4개 서브에 복제</td>
+          <td><span class="tag t-warn">효율 낮음</span></td>
+        </tr>
+        <tr>
+          <td>익명 대량 게시</td>
+          <td>u/Ok_Corgi4610 외 5개</td>
+          <td class="num">13</td>
+          <td>소속 미공개. 2025-11-08 동일 날짜 생성 계정 3개가 같은 서브에서 활동</td>
+          <td><span class="tag t-bad">규정 위반</span></td>
+        </tr>
+        <tr>
+          <td>자체 서브레딧</td>
+          <td>u/see_new<br>(r/plasticsurgerykorea)</td>
+          <td class="num">3</td>
+          <td>2020년 개설 후 5년간 구독자 413명</td>
+          <td><span class="tag t-bad">실패</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>확인된 사실</h3>
+
+  <h4>1. 의사 실명 계정이 병원 계정보다 40배 효율이 높습니다</h4>
+  <p>같은 전후 사진을 올려도 계정 성격에 따라 반응이 달라집니다. 미국 성형외과 의사 계정은 글당 평균 399업보트, 최고 1,247업보트를 기록했습니다. 반면 병원 명의 계정은 평균 9업보트입니다.</p>
+
+  <h4>2. 개인 서사가 붙은 글만 폭발합니다</h4>
+  <p>u/DRYONGWOOKIM의 글 38건 평균은 31업보트인데, 단 한 글이 545업보트에 댓글 146개를 받았습니다.</p>
+  <blockquote>
+    "제 어머니를 직접 수술했습니다. 흥미로운 건, 수술보다 어머니를 설득하는 게 더 어려웠다는 겁니다."
+    <span class="src">r/Facelift_Surgery (업보트 545) — 같은 의사의 다른 글 대비 17배</span>
+  </blockquote>
+
+  <h4>3. 자체 서브레딧은 작동하지 않습니다</h4>
+  <p>Seye Clinic이 <b>완전히 같은 글</b>을 같은 날 두 곳에 올린 기록이 있습니다.</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th>게시 위치</th><th class="num">업보트</th><th class="num">댓글</th></tr></thead>
+      <tbody>
+        <tr><td>r/KoreaSeoulBeauty (외부 커뮤니티)</td><td class="num">9</td><td class="num">2</td></tr>
+        <tr><td>자기 프로필 (u_SeyeClinic-Seoul)</td><td class="num">3</td><td class="num"><b>0</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">r/plasticsurgerykorea는 2020년 개설 후 5년간 구독자 413명에 머물러 있습니다. 자체 공간은 시간이 해결해주지 않습니다.</p>
+
+  <h4>4. 커뮤니티 자체가 업체 소유인 경우가 있습니다</h4>
+  <p>r/K_beauty_insider(구독자 9,144명)는 모더레이터가 u/Top-Promotion-4864 한 명이며, 계정 생성일과 서브레딧 개설일이 2025년 9월 16일로 동일합니다. 중립 커뮤니티가 아니라 1인 운영 공간입니다.</p>
+
+  <h4>5. 부정 후기의 확산력이 압도적입니다</h4>
+  <div class="tw">
+    <table>
+      <thead><tr><th>스레드</th><th class="num">업보트</th><th>비고</th></tr></thead>
+      <tbody>
+        <tr><td>"Ppeum 클리닉은 피하세요"</td><td class="num">932</td><td>2023년 글이 2026년 AI 답변에도 계속 인용</td></tr>
+        <tr><td>"강남 Q-Line에서 지방흡입하다 죽을 뻔했다"</td><td class="num">1,094</td><td>같은 작성자가 후속 고발글 연재</td></tr>
+        <tr><td>"Mi&amp;Mi 클리닉 신경 손상 폭로 후 폐업했나"</td><td class="num">451</td><td>피해자 모집 글까지 운영</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">사고 1건이 홍보 글 100건을 덮습니다. 조작성 작업이 발각될 경우 그 자체가 이런 글의 소재가 됩니다.</p>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2>04 · 전략 방향</h2>
+
+  <div class="answer">
+    <div class="lbl">전략</div>
+    <p>강남 대형 클리닉과 "서울 최고 피부과"로 경쟁하지 않습니다. <b>홍대 + 리프팅 + 영어 1:1 진료</b>라는 아직 주인이 없는 자리를 먼저 차지합니다.</p>
+  </div>
+
+  <h3>포지셔닝</h3>
+  <div class="grid">
+    <div class="card">
+      <div class="k">포지션</div>
+      <div class="v" style="font-size:17px;line-height:1.5">강남 공장형이 아닌,<br>홍대에서 원장이 직접</div>
+      <div class="d">기존 후기에서 이미 형성된 인식을 확장</div>
+    </div>
+    <div class="card">
+      <div class="k">핵심 무기</div>
+      <div class="v" style="font-size:17px;line-height:1.5">Sofwave · 리프팅<br>영어 1:1 · 업셀링 없음</div>
+      <div class="d">Sofwave는 Ultherapy 대비 언급량이 1/4로 경쟁이 적음</div>
+    </div>
+    <div class="card">
+      <div class="k">주 전장</div>
+      <div class="v" style="font-size:17px;line-height:1.5">r/KoreaSeoulBeauty<br>한 곳에서 시작</div>
+      <div class="d">한 곳에서 검증 후 확장</div>
+    </div>
+  </div>
+
+  <h3>경쟁 구도 안에서의 위치</h3>
+  <div class="viz">
+    <div class="viz-t">서울 피부과 포지셔닝 · Reddit·AI 검색 언급 기준</div>
+    <div style="padding-left:78px;padding-right:10px">
+      <div class="map">
+        <div class="map-y">1:1 개인 진료</div>
+        <div class="map-y2">고회전 공장형</div>
+        <div class="map-x2">홍대·마포·명동</div>
+        <div class="map-x">강남·청담</div>
+
+        <div class="zone" style="left:2%;top:4%;width:40%;height:38%"></div>
+        <div class="zone-l" style="left:3%;top:-20px">목표 영역 — 경쟁 공백</div>
+
+        <div class="dot us" style="left:20%;top:20%"><span>뷰티블라썸 (홍대)</span></div>
+        <div class="dot" style="left:30%;top:47%"><span>Cellin</span></div>
+        <div class="dot" style="left:16%;top:70%"><span>Forena</span></div>
+        <div class="dot" style="left:38%;top:84%"><span>Toxnfill</span></div>
+        <div class="dot" style="left:63%;top:30%"><span>Repic</span></div>
+        <div class="dot" style="left:84%;top:18%"><span>Muse</span></div>
+        <div class="dot" style="left:70%;top:62%"><span>Lienjang</span></div>
+        <div class="dot" style="left:88%;top:80%"><span>Ppeum</span></div>
+        <div class="dot" style="left:58%;top:90%"><span>Vands</span></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:34px;margin-bottom:0;text-align:center;font-size:12.5px">언급량 상위 클리닉은 대부분 강남에 집중돼 있으며, 홍대·마포권에서 1:1 진료를 내세우는 자리는 비어 있습니다. 기존 후기에서 이미 "원장 2인 1:1 케어"로 인식되고 있어 진입 비용이 낮습니다.</p>
+  </div>
+
+  <h3>유입 경로 설계</h3>
+  <div class="viz">
+    <div class="viz-t">왜 댓글부터 시작하는가</div>
+    <div class="fun">
+      <div class="fun-col">
+        <div class="fun-h ok">적용할 경로</div>
+        <div class="step ok"><b>큰 서브레딧에서 답변</b><small>클리닉명 없이 질문에 답합니다</small></div>
+        <div class="arr">▼</div>
+        <div class="step ok"><b>아이디 클릭</b><small>도움을 받은 사람이 작성자를 확인합니다</small></div>
+        <div class="arr">▼</div>
+        <div class="step ok"><b>프로필 소개글 확인</b><small>소속을 밝힌 고정 게시물</small></div>
+        <div class="arr">▼</div>
+        <div class="fun-end ok">문의 · 내원 · AI 인용 축적</div>
+      </div>
+      <div class="fun-div"></div>
+      <div class="fun-col">
+        <div class="fun-h no">제외한 경로</div>
+        <div class="step no"><b>자체 서브레딧 개설</b><small>내 공간이라 규정 제약은 없습니다</small></div>
+        <div class="arr">▼</div>
+        <div class="step dim"><b>구독자 0명에서 시작</b><small>검색으로 유입되는 구조가 아닙니다</small></div>
+        <div class="arr">▼</div>
+        <div class="step dim"><b>글을 쌓아도 노출 없음</b><small>r/plasticsurgerykorea: 5년간 413명</small></div>
+        <div class="arr">▼</div>
+        <div class="fun-end no">댓글 0 · 유입 없음</div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:20px;margin-bottom:0;text-align:center;font-size:12.5px">동일 클리닉이 같은 글을 같은 날 양쪽에 게시한 사례: 외부 커뮤니티 업보트 9·댓글 2 / 자체 공간 업보트 3·댓글 0</p>
+  </div>
+
+  <h3>계정 구성</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>계정</th><th>성격</th><th>활동 범위</th><th>보유</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>원장 실명 계정</b><br><span class="tag t-neu">권장</span></td>
+          <td>의사 개인 명의 + 병원 소속 공개<br>예: DrLee_BeautyBlossom</td>
+          <td>게시 허용 4곳 게시 + 전 서브 댓글</td>
+          <td>병원</td>
+        </tr>
+        <tr>
+          <td>병원 공식 계정<br><span class="tag t-neu">대안</span></td>
+          <td>병원 명의<br>예: BeautyBlossomClinic</td>
+          <td>동일하나 효율이 낮음 (평균 9 vs 38)</td>
+          <td>병원</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="call">
+    <div class="h">계정 운영 원칙</div>
+    <p><b>계정 생성과 비밀번호는 병원이 보유합니다.</b> 대행사 기기·네트워크에서 계정을 만들면 대행사가 운영하는 다른 계정들과 같은 신호로 묶입니다. Reddit의 밴 회피 필터는 여러 신호를 종합해 연관 계정을 판단하므로, 대행사 계정 중 하나가 정지되면 병원 계정도 함께 영향을 받을 수 있습니다.</p>
+  </div>
+
+  <h3>유튜브 채널명 문제</h3>
+  <p>AI 검색 실측에서 "한국 K뷰티 의사 유튜브 채널"을 물었을 때 두 엔진 모두 <b>"Seoul Beauty - Doctor lee"라는 다른 채널</b>을 1순위로 답했습니다. 병원 채널인 "K-Beauty Doctor Lee"는 노출되지 않았습니다. 이름이 유사해 혼동·경쟁이 발생하고 있을 가능성이 있어 별도 검토가 필요합니다.</p>
+</section>
+
+<!-- 5 -->
+<section id="s5">
+  <h2>05 · 3개월 실행 계획</h2>
+
+  <div class="answer">
+    <div class="lbl">기간 설정 근거</div>
+    <p>Reddit은 게시 직후 조회수보다 콘텐츠가 삭제되지 않고 유지되는지, 대화가 이어지는지가 중요합니다. 또한 AI 엔진이 Reddit 게시물을 크롤링해 인용하기까지 시간이 걸립니다. 3개월은 계정 신뢰도 확보(1개월), 콘텐츠 축적(1개월), 인용 반영 확인(1개월)에 필요한 최소 기간입니다.</p>
+  </div>
+
+  <h3>월별 구조</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>구분</th><th>기간</th><th>목표</th><th>주요 활동</th><th class="num">대행사</th></tr></thead>
+      <tbody>
+        <tr><td><b>1개월차</b></td><td>Week 1–4</td><td>계정 신뢰도 확보</td><td>구독·관찰 → 댓글 중심</td><td class="num">미사용</td></tr>
+        <tr><td><b>2개월차</b></td><td>Week 5–8</td><td>콘텐츠 축적</td><td>소개글 → 정보성 글 정기 게시</td><td class="num">미사용</td></tr>
+        <tr><td><b>3개월차</b></td><td>Week 9–12</td><td>확장·검증</td><td>AMA, 영미권 서브 확장, GEO 재측정</td><td class="num">건별 판단</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tl">
+    <div class="tl-i">
+      <div class="tl-w">WEEK 1</div>
+      <div class="tl-t">계정 생성 및 관찰</div>
+      <div class="tl-d">
+        <ul>
+          <li>계정 생성 (병원 기기·네트워크에서 직접)</li>
+          <li>프로필에 소속 명시, 영문 소개 작성</li>
+          <li>서브레딧 6곳 구독: KoreaSeoulBeauty, KoreaTravelBeauty, koreatravel, KoreanBeauty, SeoulPlasticSurgery, K_beauty_insider</li>
+          <li><b>글·댓글 작성 없이 읽기만</b> — 신규 계정의 즉시 게시는 자동 필터 대상</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">WEEK 2–4</div>
+      <div class="tl-t">댓글 활동 (가장 중요)</div>
+      <div class="tl-d">
+        <ul>
+          <li>댓글 30~40건 작성, 목표 카르마 50 이상</li>
+          <li><b>클리닉명 언급 없이</b> 질문에만 답변</li>
+          <li>대상 질문 유형: "홍대 클리닉 추천", "영어 되는 곳", "Sofwave 어디서", "클리닉 고르기 어렵다"</li>
+          <li>답변 내용: 시술 차이, 가격 구조, 상담 시 확인 사항</li>
+          <li>이 기간에 글을 쓰지 않는 것이 핵심입니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">WEEK 5</div>
+      <div class="tl-t">소개글 게시</div>
+      <div class="tl-d">
+        <ul>
+          <li>r/KoreaSeoulBeauty에 클리닉 소개글 1회 (규정상 허용된 유일한 홍보 글)</li>
+          <li>병원 내부·장비 실사진 포함 가능</li>
+          <li>프로필 상단에 고정</li>
+          <li>동시에 r/SeoulPlasticSurgery 모더레이터 인증 요청 발송</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">WEEK 6–8</div>
+      <div class="tl-t">정보성 콘텐츠 정기 운영</div>
+      <div class="tl-d">
+        <ul>
+          <li>5일에 1회 게시 (r/KoreaSeoulBeauty 규정 한도), 월 5~6건</li>
+          <li>주제안: Sofwave vs Ultherapy vs Onda 가격 구조 / 공장형과 1:1 진료 구분법 / 당일 시술 후 비행 가능 여부 / 어두운 피부톤 레이저 주의사항</li>
+          <li>댓글 활동 주 5건 이상 유지</li>
+          <li>환자 후기 요청 절차 가동 시작</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">WEEK 9–10</div>
+      <div class="tl-t">영미권 확장 및 AMA</div>
+      <div class="tl-d">
+        <ul>
+          <li>r/PlasticSurgery(37.9만) 주 1회 시험 게시 — 제목에 클리닉 게시임 명시</li>
+          <li>r/SeoulPlasticSurgery 인증 완료 후 의사 AMA 진행</li>
+          <li><b>원장님 직접 답변 필요</b></li>
+          <li>참고: 2026년 9월 타 서울 피부과가 동일 형식으로 진행한 선례 있음</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">WEEK 11</div>
+      <div class="tl-t">GEO 재측정</div>
+      <div class="tl-d">
+        <ul>
+          <li>설계한 프롬프트 27개로 재측정</li>
+          <li>기준값 대비 변화 확인 (언급률 15% → ?)</li>
+          <li>인용된 Reddit 스레드에 자사 글이 포함됐는지 확인</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">WEEK 12</div>
+      <div class="tl-t">결과 정리 및 대행사 활용 판단</div>
+      <div class="tl-d">
+        <ul>
+          <li>3개월 성과 리포트 작성</li>
+          <li>자체 계정으로 닿지 않는 영역 식별</li>
+          <li>해당 영역에 한정해 대행사 건별 발주 검토 (9장 참조)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>병행 과제 — 실제 환자 후기 유도</h3>
+  <p>클리닉 계정이 진입할 수 없는 r/KoreaTravelBeauty·r/koreatravel이 실제로는 뷰티블라썸 언급이 가장 많은 채널입니다. 전부 실제 방문자가 작성한 글입니다.</p>
+  <ul class="plain">
+    <li>내원한 영어권 환자에게 후기 작성을 요청하는 절차 마련</li>
+    <li>할인·혜택을 제공한 경우 "할인을 받고 작성한 후기"임을 명시하도록 안내 (r/KoreaSeoulBeauty 규정 요구사항)</li>
+    <li>월 2~3건만 확보해도 공식계정 게시 10건 이상의 효과를 기대할 수 있습니다</li>
+  </ul>
+</section>
+
+<!-- 6 -->
+<section id="s6">
+  <h2>06 · 콘텐츠 원칙</h2>
+
+  <div class="dd">
+    <div class="dd-b do">
+      <div class="dd-h">허용되는 것</div>
+      <ul>
+        <li>시술 가격 구조 설명 (샷 수·용량별 차이 등)</li>
+        <li>본문에 직접 작성한 가격표</li>
+        <li>병원 내부·장비 실사진</li>
+        <li>동의를 받은 시술 장면 (필요 시 NSFW 태그)</li>
+        <li>보정하지 않은 전후 사진</li>
+        <li>의사의 판단 근거 설명</li>
+        <li>사용자가 먼저 요청한 경우의 병원 링크·상세 안내</li>
+      </ul>
+    </div>
+    <div class="dd-b dont">
+      <div class="dd-h">금지되는 것</div>
+      <ul>
+        <li>할인·이벤트·프로모션 고지</li>
+        <li>이벤트 랜딩 이미지 게시</li>
+        <li>자체 제작 홍보 그래픽</li>
+        <li>요청받지 않은 홈페이지 링크</li>
+        <li>쿠폰·추천 코드</li>
+        <li>보정한 전후 사진</li>
+        <li>AI 생성 문장·이미지 (다수 서브 명시 금지)</li>
+        <li>다계정 투표·카르마 작업</li>
+        <li>삭제된 글의 즉시 재게시</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="call">
+    <div class="h">이벤트 홍보에 대하여</div>
+    <p>Reddit에는 이벤트·할인을 알릴 수 있는 통로가 없습니다. 이미지로 올리거나 링크로 유도하는 방식 모두 규정 위반이며, 특히 홍보 링크는 도메인 차단으로 이어질 수 있습니다. 도메인이 차단되면 이후 실제 환자가 병원 링크를 게시해도 자동 삭제됩니다.</p>
+    <p>대신 <b>가격을 본문 텍스트로 공개하는 방식</b>이 Reddit에서 가장 효과적인 홍보입니다. 실제로 "강남 25개 시술 2026년 공개가격 정리" 글이 업보트 47을, "15개 클리닉 실제 가격대 조사" 글은 AI 답변 인용까지 확보했습니다. AI는 이미지 속 글자가 아닌 텍스트만 읽어갑니다.</p>
+  </div>
+
+  <h3>권장 게시물 형식</h3>
+  <div class="sample">
+    <div class="sample-h">r/KoreaSeoulBeauty · 예시</div>
+    <div class="sample-b">
+      <div class="t">Sofwave in Hongdae: what you actually pay (Sept 2026)</div>
+      <table>
+        <thead><tr><th>Shots</th><th>Typical Seoul range</th><th>Ours</th></tr></thead>
+        <tbody>
+          <tr><td>100</td><td>600,000 ~ 900,000 KRW</td><td>700,000</td></tr>
+          <tr><td>200</td><td>1,100,000 ~ 1,600,000 KRW</td><td>1,300,000</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px"><b>Things to check before you book:</b></p>
+      <p>1. Ask the shot count, not the package name. The same "Sofwave" can mean 50 or 300 shots.<br>
+         2. Ask whether numbing cream and post-care are included.<br>
+         3. Ask whether VAT refund applies for foreign visitors.</p>
+      <div class="disc">Disclosure: I work at Beauty Blossom Clinic in Hongdae.</div>
+    </div>
+  </div>
+  <p class="note">같은 정보라도 "이벤트 30% 할인"은 광고로 삭제되고, 위와 같은 형식은 정보로 수용됩니다. 소속을 밝히는 것이 오히려 신뢰를 높입니다.</p>
+
+  <h3>콘텐츠 방향</h3>
+  <p>조사 결과 기술 설명보다 <b>판단의 이유</b>를 설명하는 글이 압도적으로 높은 반응을 얻었습니다.</p>
+  <div class="tw">
+    <table>
+      <thead><tr><th>피해야 할 각도</th><th>권장 각도</th></tr></thead>
+      <tbody>
+        <tr><td>Sofwave 장비 소개</td><td>이 환자에게 Sofwave 대신 Onda를 권한 이유</td></tr>
+        <tr><td>우리 병원 시술 목록</td><td>상담 때 반드시 물어야 할 10가지</td></tr>
+        <tr><td>최신 장비 도입 안내</td><td>같은 시술인데 가격이 3배 차이 나는 이유</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="s7">
+  <h2>07 · 리스크 관리</h2>
+
+  <h3>복구 가능성 구분</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>발생 상황</th><th>복구 가능 여부</th><th>영향</th></tr></thead>
+      <tbody>
+        <tr><td>게시글 삭제</td><td><span class="tag t-ok">가능</span></td><td>수정 후 재검토 요청</td></tr>
+        <tr><td>서브레딧 단위 밴</td><td><span class="tag t-warn">부분</span></td><td>해당 커뮤니티만 활동 중단</td></tr>
+        <tr><td>계정 정지</td><td><span class="tag t-warn">부분</span></td><td>누적 카르마·이력 소실</td></tr>
+        <tr><td>브랜드 공개 블랙리스트 등재</td><td><span class="tag t-bad">불가</span></td><td>영구 기록</td></tr>
+        <tr><td>"조작한다" 스레드 생성</td><td><span class="tag t-bad">불가</span></td><td>검색·AI 답변에 지속 인용</td></tr>
+        <tr><td>도메인 차단</td><td><span class="tag t-bad">불가</span></td><td>실제 환자의 링크 게시까지 차단</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">대행사가 잃는 것은 계정이지만 병원이 잃는 것은 브랜드 기록입니다. 비용을 지불하는 쪽이 더 큰 리스크를 부담하는 구조이므로, 조작성 작업을 외주로 진행하는 방식은 권하지 않습니다.</p>
+
+  <h3>게시글 삭제 시 대응 절차</h3>
+  <div class="tl">
+    <div class="tl-i">
+      <div class="tl-w">STEP 1</div>
+      <div class="tl-t">사유 확인</div>
+      <div class="tl-d">모더레이터 메시지 또는 AutoModerator 알림에서 삭제 사유와 해당 규정을 확인합니다.</div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">STEP 2</div>
+      <div class="tl-t">유형별 대응</div>
+      <div class="tl-d">
+        <ul>
+          <li>형식·제목·링크 문제 → 수정 후 모드메일로 재검토 요청</li>
+          <li>모더레이터 승인 시 → 수정본 1회에 한해 재게시</li>
+          <li>홍보 금지·주제 부적합 → 해당 서브 게시 중단, 댓글형으로 전환</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-w">STEP 3</div>
+      <div class="tl-t">기록</div>
+      <div class="tl-d">삭제 URL·사유·대응 내용·대체 전략을 운영 시트에 기록하고 주간 리포트에 포함합니다.</div>
+    </div>
+  </div>
+
+  <div class="call">
+    <div class="h">동일 기기 다계정 운영 원칙</div>
+    <p>Reddit 공식 정책상 다계정 보유 자체는 허용됩니다. 금지되는 것은 같은 게시물에 두 계정으로 투표하는 행위, 밴 회피, 그리고 소속을 숨긴 참여입니다.</p>
+    <p>운영 규칙: 두 계정이 같은 스레드에 동시 등장하지 않음 · 서로 투표하거나 답글을 달지 않음 · 한 계정이 밴되면 다른 계정으로 해당 서브에 재진입하지 않음.</p>
+  </div>
+
+  <h3>확인이 필요한 사항</h3>
+  <ul class="plain">
+    <li>국내 의료법상 비급여 가격 광고 및 할인율 표기 제한이 영어권 대상 해외 게시물에 어디까지 적용되는지 별도 검토가 필요합니다.</li>
+    <li>환자 시술 장면·얼굴이 포함된 이미지는 사전 동의서 확보와 식별 최소화 처리가 선행되어야 합니다.</li>
+  </ul>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2>08 · 성과 측정</h2>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>지표</th><th class="num">현재 (2026-09-21)</th><th class="num">1개월</th><th class="num">2개월</th><th class="num">3개월 목표</th><th>측정 방법</th></tr></thead>
+      <tbody>
+        <tr><td>AI 검색 브랜드 언급률</td><td class="num">15% (3/20)</td><td class="num">—</td><td class="num">20%</td><td class="num">30% 이상</td><td>프롬프트 27개 재측정</td></tr>
+        <tr><td>"홍대" 관련 질문 노출</td><td class="num">0회</td><td class="num">—</td><td class="num">—</td><td class="num">1회 이상</td><td>지역 프롬프트 4종</td></tr>
+        <tr><td>Reddit 인용 시 자사 스레드 포함</td><td class="num">0건</td><td class="num">—</td><td class="num">—</td><td class="num">1건 이상</td><td>인용 출처 URL 확인</td></tr>
+        <tr><td>계정 카르마</td><td class="num">0</td><td class="num">50</td><td class="num">150</td><td class="num">300 이상</td><td>프로필</td></tr>
+        <tr><td>누적 게시글</td><td class="num">0건</td><td class="num">0건</td><td class="num">6건</td><td class="num">12건 이상</td><td>게시 이력</td></tr>
+        <tr><td>게시글 유지율</td><td class="num">—</td><td class="num">—</td><td class="num">80%</td><td class="num">80% 이상</td><td>게시 URL 생존 확인</td></tr>
+        <tr><td>신규 후기 스레드</td><td class="num">—</td><td class="num">—</td><td class="num">1건</td><td class="num">3건 이상</td><td>브랜드명 검색</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">7개 지표 중 절반 이상 달성 시 자체 운영을 유지하고, 미달 항목에 한정해 대행사 건별 발주를 검토합니다. 측정 결과는 기존 운영 시트에 누적 기록합니다.</p>
+
+  <div class="call">
+    <div class="h">1개월차에 게시글 지표가 0인 이유</div>
+    <p>첫 달은 의도적으로 게시물을 작성하지 않습니다. 신규 계정의 즉시 게시는 자동 필터 대상이며, 첫 글이 홍보성으로 분류될 경우 해당 계정의 이후 활동 전반이 제약받습니다. 첫 달의 유일한 지표는 카르마입니다.</p>
+  </div>
+
+  <h3>주간 점검 항목</h3>
+  <ul class="plain">
+    <li>게시 URL 목록과 생존 여부</li>
+    <li>스레드별 업보트·댓글 수</li>
+    <li>사용자 질문 및 DM 문의 건수</li>
+    <li>삭제 발생 시 사유와 대응 내역</li>
+  </ul>
+</section>
+
+<!-- 9 -->
+<section id="s9">
+  <h2>09 · 역할 분담과 대행사 활용</h2>
+
+  <div class="answer">
+    <div class="lbl">원칙</div>
+    <p>3개월간 자체 계정을 우선 육성하며 대행사를 사용하지 않습니다. 이후 자체 계정으로 도달할 수 없는 영역에 한정해, 건당 비용이 높더라도 <b>건별 발주</b>로 집행합니다.</p>
+  </div>
+
+  <div class="judge">
+    <div class="judge-l">의사결정 배경</div>
+    <div class="judge-q">대행사 비용을 먼저 쓰지 않기로 한 이유는,<br>지금 돈을 써서 살 수 있는 것이 병원에 남지 않기 때문입니다.</div>
+
+    <div class="judge-g">
+      <div class="judge-i">
+        <div class="n">01</div>
+        <div class="t">초기에는 살 것이 없습니다</div>
+        <div class="d">첫 달의 핵심 작업은 댓글입니다. 이걸 외주로 돌리면 그 자체가 조작이 되고, 무엇보다 그렇게 쌓은 카르마는 대행사 계정에 남습니다.</div>
+      </div>
+      <div class="judge-i">
+        <div class="n">02</div>
+        <div class="t">사전 조사는 이미 끝났습니다</div>
+        <div class="d">업체가 패키지로 파는 서브레딧 조사, 경쟁사 분석, AI 인용 진단, 프롬프트 설계는 이번 사전 진단으로 확보했습니다. 같은 걸 다시 살 필요가 없습니다.</div>
+      </div>
+      <div class="judge-i">
+        <div class="n">03</div>
+        <div class="t">리스크가 비대칭입니다</div>
+        <div class="d">문제가 생기면 대행사는 계정을 잃지만 병원은 브랜드 기록을 잃습니다. 비용을 지불하는 쪽이 더 큰 위험을 지는 구조입니다.</div>
+      </div>
+      <div class="judge-i">
+        <div class="n">04</div>
+        <div class="t">자산이 남는 방향으로</div>
+        <div class="d">계정 카르마, 게시 이력, 모더레이터 인증은 한번 확보하면 계속 남습니다. 반면 대행사 실적은 계약이 끝나면 사라집니다.</div>
+      </div>
+      <div class="judge-i">
+        <div class="n">05</div>
+        <div class="t">그래도 필요한 순간은 옵니다</div>
+        <div class="d">자체 계정이 못 들어가는 곳, 물량이 부족한 시점이 옥니다. 그때는 <b>건당 단가가 높더라도</b> 필요한 건만 발주하는 것이 월 계약보다 유리합니다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="viz">
+    <div class="viz-t">비용 집행 방식 비교</div>
+    <div class="cost">
+      <div class="cost-row">
+        <div class="cost-lbl">대행사 월 계약<small>처음부터 지출</small></div>
+        <div class="bars">
+          <div class="bar pay">지출</div>
+          <div class="bar pay">지출</div>
+          <div class="bar pay">지출</div>
+          <div class="bar pay">지출</div>
+          <div class="bar pay">지출</div>
+          <div class="bar pay">지출</div>
+        </div>
+      </div>
+      <div class="cost-row">
+        <div class="cost-lbl">└ 남는 자산<small>계약 종료 시</small></div>
+        <div class="bars">
+          <div class="bar none">—</div>
+          <div class="bar none">—</div>
+          <div class="bar none">—</div>
+          <div class="bar none">—</div>
+          <div class="bar none">—</div>
+          <div class="bar none">대행사 계정에 귀속</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="height:22px"></div>
+
+    <div class="cost">
+      <div class="cost-row">
+        <div class="cost-lbl">자체 운영 후 건별<small>채택한 방식</small></div>
+        <div class="bars">
+          <div class="bar own">자체</div>
+          <div class="bar own">자체</div>
+          <div class="bar own">자체</div>
+          <div class="bar pay">필요 시</div>
+          <div class="bar pay">필요 시</div>
+          <div class="bar pay">필요 시</div>
+        </div>
+      </div>
+      <div class="cost-row">
+        <div class="cost-lbl">└ 남는 자산<small>병원 귀속</small></div>
+        <div class="bars">
+          <div class="bar none">카르마 50</div>
+          <div class="bar none">카르마 150</div>
+          <div class="bar asset">카르마 300<br>게시 12건</div>
+          <div class="bar asset">누적</div>
+          <div class="bar asset">누적</div>
+          <div class="bar asset">누적</div>
+        </div>
+      </div>
+    </div>
+    <div class="months">
+      <span>1개월</span><span>2개월</span><span>3개월</span><span>4개월</span><span>5개월</span><span>6개월</span>
+    </div>
+    <p class="note" style="margin-top:20px;margin-bottom:0;text-align:center;font-size:12.5px">동일한 기간을 써도, 계정 신뢰도와 게시 이력이 어느 쪽에 남는지가 달라집니다.</p>
+  </div>
+
+  <h3>3개월간 역할 분담</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>주체</th><th>담당 업무</th><th>비고</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>병원</b></td>
+          <td>계정 생성 및 비밀번호 보유 · 게시 최종 승인 · 원장 AMA 답변 · 환자 후기 요청 절차 운영 · 의료광고 규정 검토</td>
+          <td>계정 소유권은 병원에 귀속</td>
+        </tr>
+        <tr>
+          <td><b>운영 지원</b></td>
+          <td>서브레딧 규정 모니터링 · 댓글·게시글 영문 초안 작성 · 게시 일정 관리 · GEO 프롬프트 측정 · 주간 리포트</td>
+          <td>초안 작성 후 병원 승인을 거쳐 게시</td>
+        </tr>
+        <tr>
+          <td>외부 대행사</td>
+          <td>—</td>
+          <td><span class="tag t-neu">3개월간 미사용</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>자체 운영을 먼저 하는 이유</h4>
+  <ul class="plain">
+    <li>초기 활동은 댓글 중심이며, 이를 외주로 대행할 경우 그 자체가 조작에 해당합니다.</li>
+    <li>사전 진단(AI 인용 현황, 서브레딧 조사, 경쟁사 분석, 프롬프트 설계)은 이미 완료되어 시트에 정리돼 있습니다.</li>
+    <li>계정 카르마·게시 이력·모더레이터 인증은 한번 확보하면 병원 자산으로 남지만, 대행사 계정의 실적은 계약 종료 시 사라집니다.</li>
+  </ul>
+
+  <h3>4개월차 이후 — 건별 발주 기준</h3>
+  <p>대행사 건별 발주 시 판단 기준은 단가가 아니라 <b>리스크가 어느 쪽에 귀속되는가</b>입니다.</p>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>발주 유형</th><th>병원명 노출</th><th>리스크 귀속</th><th>판단</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>영문 원고 제작</b><br>게시는 병원 계정으로</td>
+          <td>—</td>
+          <td>대행사 미관여</td>
+          <td><span class="tag t-ok">권장</span></td>
+        </tr>
+        <tr>
+          <td><b>카테고리 콘텐츠</b><br>"서울 리프팅 시술 비교" 등 병원명 없는 정보글</td>
+          <td>없음</td>
+          <td>대행사 계정</td>
+          <td><span class="tag t-ok">가능</span></td>
+        </tr>
+        <tr>
+          <td><b>서브레딧 진입 대행</b><br>자체 계정이 막힌 커뮤니티 공략</td>
+          <td>간접</td>
+          <td>혼합</td>
+          <td><span class="tag t-warn">조건부</span></td>
+        </tr>
+        <tr>
+          <td><b>병원명 추천·후기 작업</b><br>제3자 계정으로 병원을 직접 추천</td>
+          <td>직접</td>
+          <td><b>병원</b></td>
+          <td><span class="tag t-bad">권장하지 않음</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="call">
+    <div class="h">여론 형성 발주 시 검토 사항</div>
+    <p>제3자 계정이 병원명을 직접 언급하는 작업은 효과가 빠르지만, 문제가 발생했을 때 대행사는 계정을 잃고 병원은 브랜드 기록을 잃습니다. 조사 과정에서 확인된 r/KoreaSeoulBeauty 규정은 "소속을 밝힐지 않은 개인·부계정 참여 금지"를 명시하고 있으며, r/KoreaTravelBeauty는 대행사 자체를 금지합니다.</p>
+    <p>따라서 발주 시 <b>병원명이 직접 등장하는 작업은 병원 계정으로만 수행</b>하고, 대행사에는 병원명이 들어가지 않는 카테고리 콘텐츠와 원고 제작을 배정하는 구조가 안전합니다. 병원명을 알리는 역할은 자체 계정과 실제 환자 후기가 담당합니다.</p>
+  </div>
+
+  <h4>발주 시 계약 조건</h4>
+  <ul class="plain">
+    <li>병원 계정 접근 권한을 부여하지 않습니다.</li>
+    <li>사용 계정 수와 이력, 게시 예정 서브레딧을 사전 공유받습니다.</li>
+    <li>병원 계정과 대행사 계정이 같은 스레드에 동시 등장하지 않도록 대상 서브레딧을 분리합니다.</li>
+    <li>게시 URL·삭제 여부·사유를 건별로 보고받습니다.</li>
+    <li>다계정 투표, 카르마 작업, 가짜 후기는 계약상 제외합니다.</li>
+  </ul>
+</section>
+
+<!-- 10 -->
+<section id="s10">
+  <h2>10 · 착수 전 결정 사항</h2>
+
+  <div class="answer">
+    <div class="lbl">확정된 범위</div>
+    <p>운영 주체(3개월 자체 운영)와 대행사 활용 방식(4개월차 이후 건별 발주)은 확정됐습니다. 아래 세 가지만 결정하면 착수할 수 있습니다.</p>
+  </div>
+
+  <div class="tabs">
+    <div class="tab-bar" role="tablist">
+      <button class="tab active" data-p="p1" role="tab"><span class="tn">결정 1</span>계정 유형</button>
+      <button class="tab" data-p="p2" role="tab"><span class="tn">결정 2</span>계정명</button>
+      <button class="tab" data-p="p3" role="tab"><span class="tn">결정 3</span>환자 후기 프로그램</button>
+    </div>
+
+    <!-- 결정 1 -->
+    <div class="panel active" id="p1">
+      <p class="p-q">Reddit 활동을 <b>원장 개인 명의</b>로 할지, <b>병원 명의</b>로 할지 선택합니다.</p>
+
+      <div class="opts">
+        <div class="opt rec">
+          <div class="o-badge">권장</div>
+          <div class="o-t">A. 원장 실명 계정</div>
+          <div class="o-s">예: DrLee_BeautyBlossom · 프로필에 병원 소속 명시</div>
+          <div class="o-m"><span class="o-m-k">조사 실측</span><span class="o-m-v">글당 평균 31–399 업보트</span></div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>의사 명의 계정이 병원 명의보다 글당 반응이 약 40배 높았습니다 (미국 399 vs 병원계정 9)</li>
+              <li>커뮤니티가 의학적 판단에 대한 답변을 신뢰합니다</li>
+              <li>유튜브 채널 "K-Beauty Doctor Lee"와 브랜드가 일관됩니다</li>
+              <li>AMA 진행 시 자연스럽고 모더레이터 인증도 수월합니다</li>
+              <li>개인 서사형 콘텐츠가 가능합니다 (조사에서 최고 반응 17배)</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>원장님 개인 시간이 필요합니다 (특히 AMA와 의학적 질문 답변)</li>
+              <li>답변 내용이 의사 개인 발언으로 기록됩니다</li>
+              <li>원장님 부재 시 운영 공백이 생길 수 있습니다</li>
+              <li>향후 담당자 이관이 어렵습니다</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="opt">
+          <div class="o-t">B. 병원 공식 계정</div>
+          <div class="o-s">예: BeautyBlossomClinic · 병원 명의 운영</div>
+          <div class="o-m"><span class="o-m-k">조사 실측</span><span class="o-m-v">글당 평균 4–13 업보트</span></div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>담당자가 바뀜도 계정을 그대로 인계할 수 있습니다</li>
+              <li>원장님 시간 부담이 적습니다</li>
+              <li>개인 발언 리스크가 분산됩니다</li>
+              <li>다른 서울 클리닉들이 실제로 쓰는 방식입니다 (Seye, Dana, FnB 등)</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>반응이 현저히 낮습니다. 같은 사진·같은 주제로도 차이가 큽니다</li>
+              <li>"홍보 계정"으로 먼저 인식되어 댓글 대화가 잘 안 생깁니다</li>
+              <li>의학적 질문에 답할 때 권위가 약합니다</li>
+              <li>AMA 형식과 맞지 않습니다</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt-note">절충안으로, 계정은 원장 실명으로 만들되 일상 댓글·게시글은 초안을 검토해 올리고, AMA와 의학적 판단이 필요한 질문만 원장님이 직접 답변하는 방식이 가능합니다.</div>
+    </div>
+
+    <!-- 결정 2 -->
+    <div class="panel" id="p2">
+      <p class="p-q">세 개 모두 현재 미사용 상태입니다. 참고로 <code>beautyblossom</code>과 <code>beauty_blossom</code>은 무관한 이용자가 선점하고 있습니다.</p>
+
+      <div class="opts three">
+        <div class="opt rec">
+          <div class="o-badge">권장</div>
+          <div class="o-t">DrLee_BeautyBlossom</div>
+          <div class="o-s">원장 실명 + 브랜드</div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>의사 계정임을 아이디만 보고 알 수 있습니다</li>
+              <li>유튜브 채널명과 연결됩니다</li>
+              <li>타 의사 계정과 같은 명명 방식입니다 (DrJunyoungKim 등)</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>길어서 가독성이 약간 떨어집니다</li>
+              <li>원장님 교체 시 변경이 어렵습니다</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="opt">
+          <div class="o-t">BeautyBlossomClinic</div>
+          <div class="o-s">병원명 직관형</div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>병원명이 명확해 검색에 유리합니다</li>
+              <li>모더레이터 인증 시 신원 확인이 쉬운 편입니다</li>
+              <li>담당자 변경에 영향을 받지 않습니다</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>첫인상이 기업 계정이라 댓글 반응이 차갑습니다</li>
+              <li>토상형 의사 콘텐츠와 어울리지 않습니다</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="opt">
+          <div class="o-t">BeautyBlossomSeoul</div>
+          <div class="o-s">병원명 + 지역</div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>외국인에게 위치가 즉시 전달됩니다</li>
+              <li>"Clinic"보다 홍보성이 약해 보입니다</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>실제 위치는 홍대·마포인데 "Seoul"은 범위가 넓습니다</li>
+              <li>핵심 전략인 "홍대" 포지셔닝과 어긍나며, 강남 대형 클리닉과 직접 비교됩니다</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt-note">계정명은 생성 후 변경이 어렵습니다. 또한 결정 1에서 병원 공식 계정을 선택하실 경우 첫 번째 안은 제외됩니다.</div>
+    </div>
+
+    <!-- 결정 3 -->
+    <div class="panel" id="p3">
+      <p class="p-q">내원한 영어권 환자에게 Reddit 후기 작성을 요청하는 절차를 운영할지 결정합니다.</p>
+
+      <div class="opts">
+        <div class="opt rec">
+          <div class="o-badge">권장</div>
+          <div class="o-t">A. 도입 (2개월차부터)</div>
+          <div class="o-s">할인·혜택 제공 시 "할인받고 작성한 후기"임을 명시하도록 안내</div>
+          <div class="o-m"><span class="o-m-k">조사 근거</span><span class="o-m-v">기존 언급 9건 대부분이 이 경로</span></div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>클리닉 계정이 진입할 수 없는 커뮤니티에 도달합니다 (r/KoreaTravelBeauty, r/koreatravel)</li>
+              <li>뷰티블라썸 언급 9건 중 반수 이상이 이미 이 경로에서 나왔습니다</li>
+              <li>회원이 직접 쓴 글이라 신뢰도가 가장 높습니다</li>
+              <li>월 2~3건만 나와도 공식계정 게시 10건 이상의 효과를 기대할 수 있습니다</li>
+              <li>비용이 거의 들지 않습니다</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>후기 내용을 통제할 수 없습니다. 부정적 내용도 그대로 남습니다</li>
+              <li>환자에게 요청하는 과정에서 응대 부담이 생깁니다</li>
+              <li>공시 문구를 빠뜨리면 규정 위반으로 삭제될 수 있습니다</li>
+              <li>후기 작성률을 예측하기 어렵습니다</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="opt">
+          <div class="o-t">B. 미도입</div>
+          <div class="o-s">공식 계정 활동에만 집중</div>
+          <div class="pc">
+            <div class="pc-h good">장점</div>
+            <ul>
+              <li>응대 절차가 늘어나지 않습니다</li>
+              <li>후기 유도 관련 규정 리스크가 없습니다</li>
+              <li>의료광고 규정 검토 범위가 줄어듭니다</li>
+            </ul>
+            <div class="pc-h bad">단점</div>
+            <ul>
+              <li>언급이 가장 활발한 커뮤니티에 접근할 수단이 없습니다</li>
+              <li>신규 후기 스레드 목표(3건)를 달성하기 어렵습니다</li>
+              <li>공식 계정 글만으로는 AI 인용 확대 속도가 느립니다</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="opt-note">도입하실 경우 타 클리닉 사례처럼 안내문을 표준화해 전달하는 방식을 권해드립니다. 단, 후기 내용을 수정하거나 긍정 평가를 조건으로 거는 방식은 제외해야 합니다.</div>
+    </div>
+  </div>
+
+  <h3>확정 항목</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>항목</th><th>결정 내용</th><th>상태</th></tr></thead>
+      <tbody>
+        <tr><td>운영 주체</td><td>대행사 월 단위 계약 없이 3개월간 자체 계정 우선 육성</td><td><span class="tag t-ok">확정</span></td></tr>
+        <tr><td>대행사 활용</td><td>4개월차 이후 건별 발주 · 병원명 직접 노출 작업은 자체 계정으로만 수행</td><td><span class="tag t-ok">확정</span></td></tr>
+        <tr><td>운영 방식</td><td>초안 검토 후 게시 · AMA는 원장 직접 답변</td><td><span class="tag t-ok">확정</span></td></tr>
+        <tr><td>주 전장</td><td>r/KoreaSeoulBeauty 한 곳에서 시작 · 3개월차 영미권 확장</td><td><span class="tag t-ok">확정</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <p><b>조사 근거</b> · 서브레딧 28곳 규정 원문 확인, 게시자 138명 프로필 분석, 스레드 27건 내용 확인, AI 검색 20회 실측 (2026년 9월 21일 기준)</p>
+  <p style="margin-top:10px">상세 데이터는 별도 운영 시트(<b>뷰티블라썸 Reddit GEO 사전진단</b>)의 7개 탭에 기록돼 있습니다. 계정·모더레이터 유형 판정은 공개 정보 기반 추정이며 Reddit의 공식 확인 사항이 아닙니다.</p>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var bar = btn.closest('.tabs');
+    bar.querySelectorAll('.tab').forEach(function(b){ b.classList.remove('active'); });
+    bar.querySelectorAll('.panel').forEach(function(p){ p.classList.remove('active'); });
+    btn.classList.add('active');
+    var t = document.getElementById(btn.dataset.p);
+    if (t) t.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
