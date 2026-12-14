@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>뷰티블라썸 Reddit 운영 전략</title>
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="뷰티블라썸의 Reddit 운영 순서와 영문 게시 예시 4건, 타원 사례를 정리했습니다."><meta property="og:title" content="뷰티블라썸 Reddit 운영 전략"><meta property="og:description" content="5단계 운영 순서 · 영문 예시 4건 · 타원 사례 6건"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Montserrat:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g1:#1f5a2e;--g2:#2f7a3c;--g3:#5a9e3a;--g4:#8cc152;--g5:#e9f3df;--g6:#f5faf0;--ink:#1d2a1f;--mute:#5b6b5d;--line:#d6e6c9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:#eef2ea;color:var(--ink);font:15.5px/1.65 "Noto Sans KR",sans-serif;overflow-x:clip}
+.en{font-family:Montserrat,sans-serif}
+.page{max-width:1180px;margin:22px auto;padding:0 14px}
+.slide{background:#fff;margin:0 0 22px;padding:26px 30px 32px;box-shadow:0 2px 10px rgba(31,90,46,.08)}
+@media(max-width:640px){.slide{padding:20px 16px 24px}}
+.sh{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;border-bottom:2px solid var(--g1);padding-bottom:10px;margin-bottom:22px;flex-wrap:wrap}
+.sh h2{margin:0;font-size:22px;font-weight:900;color:var(--g1);display:flex;align-items:center;gap:10px}
+.sh h2::before{content:"";width:12px;height:22px;background:linear-gradient(var(--g4),var(--g1))}
+.sh h2 small{font:600 12px Montserrat;color:var(--g3);margin-left:4px}
+.sh .tagr{font:800 11px Montserrat;color:var(--g1);text-align:right;line-height:1.4}
+.sh .tagr span{display:block;color:var(--mute);font-weight:600}
+.pill{display:inline-block;background:var(--g1);color:#fff;font-size:13px;font-weight:700;padding:5px 14px;border-radius:20px}
+p{margin:0 0 10px}
+/* cover */
+.cover{background:linear-gradient(120deg,#fff 0 55%,var(--g6) 55%);padding:0;overflow:hidden}
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:420px}
+@media(max-width:820px){.cv{grid-template-columns:minmax(0,1fr)}}
+.cv .l{padding:44px 34px}
+.cv h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;margin:14px 0 16px;font-weight:900;color:var(--g1)}
+.cv h1 em{font-style:normal;background:linear-gradient(90deg,var(--g3),var(--g4));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cv .sub{color:var(--mute);max-width:46ch}
+.cv .r{background:linear-gradient(160deg,var(--g4),var(--g1));display:grid;align-content:center;padding:30px;gap:14px;color:#fff;position:relative}
+.cv .r::before{content:"REDDIT";position:absolute;right:-10px;bottom:-30px;font:900 120px Montserrat;color:rgba(255,255,255,.08)}
+.st{display:flex;align-items:center;gap:16px}
+.st .c{width:84px;height:84px;border-radius:50%;border:3px solid rgba(255,255,255,.7);display:grid;place-items:center;font:900 22px Montserrat;flex:none;background:rgba(255,255,255,.12)}
+.st b{display:block;font-size:17px}
+.st span{font-size:13px;opacity:.85}
+/* big numbered blocks */
+.blocks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+@media(max-width:900px){.blocks{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:520px){.blocks{grid-template-columns:minmax(0,1fr)}}
+.bk{position:relative;padding-top:8px}
+.bk .t{font-size:26px;font-weight:900;color:var(--g1);line-height:1}
+.bk .t span{display:block;font:800 13px Montserrat;color:var(--g3);margin-top:4px;letter-spacing:.5px}
+.bk .body{margin-top:12px;position:relative;background:linear-gradient(135deg,var(--g3),var(--g1));color:#fff;padding:18px 16px 18px 70px;min-height:220px;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%,8% 50%)}
+.bk:first-child .body{clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}
+@media(max-width:900px){.bk .body{clip-path:none!important;border-radius:6px}}
+.bk:nth-child(2) .body{background:linear-gradient(135deg,#6aa944,#2a6d35)}
+.bk:nth-child(3) .body{background:linear-gradient(135deg,#7ab84b,#3b8040)}
+.bk:nth-child(4) .body{background:linear-gradient(135deg,var(--g4),#4f9440)}
+.bk .n{position:absolute;left:14px;top:6px;font:900 92px/1 Montserrat;color:rgba(255,255,255,.22)}
+.bk ul{margin:0;padding:0;list-style:none;font-size:14px}
+.bk li{padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.35)}
+.bk li:last-child{border:0}
+.bk li b{display:block;font-size:14.5px}
+/* flow nodes */
+.flow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
+.fn{flex:1 1 170px;display:flex;align-items:center}
+.fn .box{flex:1;border:2px solid var(--g3);background:var(--g6);padding:14px;min-height:150px;position:relative}
+.fn .box .k{position:absolute;top:-14px;left:12px;background:var(--g1);color:#fff;font:800 12px Montserrat;padding:3px 10px;border-radius:12px}
+.fn .box h3{margin:8px 0 6px;font-size:16px;color:var(--g1)}
+.fn .box p{font-size:13.5px;color:var(--mute);margin:0}
+.fn.hot .box{background:linear-gradient(135deg,var(--g3),var(--g1));border-color:var(--g1)}
+.fn.hot .box h3,.fn.hot .box p{color:#fff}
+.fn .ar{width:34px;flex:none;display:grid;place-items:center;color:var(--g3);font:900 26px Montserrat}
+.fn:last-child .ar{display:none}
+@media(max-width:820px){.flow{flex-direction:column}.fn{flex:none}.fn{flex-direction:column}.fn .box{width:100%}.fn .ar{transform:rotate(90deg);height:34px;width:auto}}
+.loopband{margin-top:16px;background:var(--g5);border-left:6px solid var(--g4);padding:12px 16px;font-size:14px;color:var(--g1);font-weight:500}
+.amabox{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:20px;border:1px solid var(--line);padding:16px 18px}
+.amabox .c{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,var(--g4),var(--g1));color:#fff;display:grid;place-items:center;font:900 24px Montserrat}
+@media(max-width:520px){.amabox{grid-template-columns:minmax(0,1fr)}}
+/* timeline arrow */
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+@media(max-width:820px){.road{grid-template-columns:minmax(0,1fr);gap:12px}}
+.rd .hd{background:linear-gradient(90deg,var(--g3),var(--g1));color:#fff;padding:12px 26px 12px 18px;clip-path:polygon(0 0,94% 0,100% 50%,94% 100%,0 100%,4% 50%)}
+.rd:first-child .hd{clip-path:polygon(0 0,94% 0,100% 50%,94% 100%,0 100%)}
+.rd:nth-child(2) .hd{background:linear-gradient(90deg,#6aa944,#2f7a3c)}
+.rd:nth-child(3) .hd{background:linear-gradient(90deg,var(--g4),#5a9e3a)}
+@media(max-width:820px){.rd .hd{clip-path:none!important}}
+.rd .hd b{font:900 20px Montserrat;display:block}
+.rd .hd span{font-size:13px;opacity:.9}
+.rd .bd{padding:14px 16px;border:1px solid var(--line);border-top:0;margin-right:8px;min-height:220px}
+@media(max-width:820px){.rd .bd{margin:0}}
+.rd h3{margin:0 0 8px;font-size:15.5px;color:var(--g1)}
+.rd ul{margin:0 0 10px;padding-left:18px;font-size:14px}
+.rd .out{font-size:13px;background:var(--g5);padding:6px 10px;color:var(--g1);font-weight:500}
+/* subs */
+.subs{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:26px;align-items:center}
+@media(max-width:820px){.subs{grid-template-columns:minmax(0,1fr)}}
+.sr{display:grid;grid-template-columns:170px minmax(0,1fr) 62px;gap:10px;align-items:center;margin:9px 0;font-size:14px}
+@media(max-width:520px){.sr{grid-template-columns:minmax(0,1fr) 62px}.sr .bw{grid-column:1/-1}}
+.bw{height:16px;background:var(--g5)}
+.bw i{display:block;height:100%;background:linear-gradient(90deg,var(--g4),var(--g1))}
+.sr .v{font:700 13px Montserrat;text-align:right}
+.pyr{display:grid;gap:4px;justify-items:center}
+.pyr div{color:#fff;text-align:center;padding:12px 10px;font-weight:700;font-size:14px;clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
+.pyr div small{display:block;font-weight:400;font-size:12px;opacity:.9}
+.pyr .a{width:46%;background:var(--g1);clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:30px}
+.pyr .b{width:72%;background:var(--g2)}
+.pyr .c{width:100%;background:var(--g4)}
+/* bench */
+.circles{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-bottom:20px}
+.ci{text-align:center;width:150px}
+.ci .c{width:120px;height:120px;margin:0 auto 8px;border-radius:50%;background:conic-gradient(var(--g1) calc(var(--p)*1%),var(--g5) 0);display:grid;place-items:center;position:relative}
+.ci .c::after{content:"";position:absolute;inset:12px;border-radius:50%;background:#fff}
+.ci .c b{position:relative;z-index:1;font:900 24px Montserrat;color:var(--g1)}
+.ci span{font-size:13px;color:var(--mute)}
+.bench{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:760px){.bench{grid-template-columns:minmax(0,1fr)}}
+.bench h3{margin:0 0 6px;font-size:15px;color:var(--g1)}
+.br{display:grid;grid-template-columns:100px minmax(0,1fr) 40px;gap:8px;align-items:center;margin:7px 0;font-size:13.5px}
+.br .bw i.x{background:#b9c9ad}
+.br span:last-child{font:700 13px Montserrat;text-align:right}
+.src{font-size:12px;color:var(--mute);margin-top:12px}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.rules{grid-template-columns:minmax(0,1fr)}}
+.rl h3{margin:0;padding:10px 14px;color:#fff;font-size:15px;background:var(--g1)}
+.rl.no h3{background:#7a8a7c}
+.rl ul{margin:0;padding:10px 14px 10px 32px;border:1px solid var(--line);border-top:0;font-size:14.5px}
+.rl li{margin:6px 0}
+/* kpi */
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:22px}
+@media(max-width:760px){.kp{grid-template-columns:minmax(0,1fr)}}
+.kc{border:2px solid var(--g3);padding:16px;text-align:center}
+.kc .c{width:70px;height:70px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(135deg,var(--g4),var(--g1));color:#fff;display:grid;place-items:center;font:900 18px Montserrat}
+.kc b{display:block;color:var(--g1)}
+.kc span{font-size:13.5px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:var(--g1);color:#fff;text-align:left;padding:9px 12px;font-weight:700}
+td{padding:9px 12px;border-bottom:1px solid var(--line)}
+tr:nth-child(even) td{background:var(--g6)}
+.dec{display:grid;gap:8px}
+.dec div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+.dec .n{width:40px;height:40px;background:linear-gradient(135deg,var(--g4),var(--g1));color:#fff;font:900 16px/40px Montserrat;text-align:center}
+.dec small{display:block;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:700;color:var(--g1)}}
+</style>
+<style>
+body{word-break:keep-all;overflow-wrap:anywhere}.cv{min-height:0;grid-template-columns:1.25fr 1fr}.cv .l{padding:25px 30px}.cv h1{font-size:clamp(28px,3.4vw,40px);margin:12px 0}.cv .r{padding:22px 30px;gap:9px;background:linear-gradient(145deg,#467e32,var(--g1))}.cv .r:before{font-size:84px;pointer-events:none}.cv .sub{max-width:none;font-size:14px;margin:0}.st .c{height:52px;width:52px;font-size:17px;border-width:2px}.st b{font-size:16px}.st span{opacity:1}.sh h2 small{color:var(--g2)}.sh{margin-bottom:17px}.slide{padding:22px 28px 25px;margin-bottom:17px}.cover{padding:0}.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}.step{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--g6)}.step h3{display:flex;align-items:center;gap:9px;margin:0;background:linear-gradient(120deg,#377637,#1f5a2e);color:#fff;padding:12px;font-size:16px;line-height:1.4}.step h3 span{font:800 13px Montserrat,sans-serif;color:#dcf4c1}.step strong{display:block;margin:12px 12px 4px;color:var(--g1);font-size:15px}.step p{font-size:13.5px;margin:0 12px 14px}.step svg{width:20px;height:22px;position:absolute;right:-23px;top:calc(50% - 11px);color:var(--g2)}.step:nth-child(3){outline:2px solid var(--g2);outline-offset:-1px;background:#edf6e2}.loopband{margin-top:15px;padding:10px 14px}.src{font-size:13px;margin-bottom:0}.examples{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}.example{border:1px solid var(--line);display:flex;flex-direction:column}.example h3{display:flex;justify-content:space-between;align-items:center;background:var(--g1);color:white;margin:0;padding:9px 15px;font-size:15px}.example h3 span{font-size:13px;font-weight:500}.copy{padding:13px 16px 16px;word-break:normal;font-family:Arial,'Noto Sans KR',sans-serif;font-size:15px;line-height:1.48}.copy p{margin:5px 0 0}.copy h4{font-size:17px;line-height:1.35;margin:4px 0 10px;color:var(--ink)}.copy small{color:var(--g2);font:500 13px/1.45 'Noto Sans KR',sans-serif;word-break:keep-all}.guide{font-size:14px;margin-bottom:16px;color:var(--mute)}.road .rd .hd{clip-path:none;background:linear-gradient(110deg,#387736,#205a2e);padding:11px 14px;margin-right:8px}.road .rd .hd b{font:700 15px 'Noto Sans KR',sans-serif}.road .rd .bd{min-height:0;font-size:14px}.road .rd{display:flex;flex-direction:column}.rd .bd{flex:1}.rd .bd p:last-child{margin:0}.road .rd:last-child>*{margin-right:0}.step strong,.st b{font-variant-numeric:tabular-nums}.tagr span{margin-top:2px}#evidence td{padding:7px 12px;vertical-align:middle}.cell-note{margin-top:0}#evidence td:last-child{font-weight:700;color:var(--g1);font-variant-numeric:tabular-nums}#evidence th:nth-child(2){width:38%}#evidence th:last-child{width:15%}.quick{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px;font-size:14px}.quick a{color:var(--g1);font-weight:700;text-underline-offset:4px}.quick a:hover{color:var(--g2)}
+@media(max-width:1000px){.seq{gap:18px}.step svg{width:14px;right:-17px}.step h3{font-size:14px;gap:5px;padding:10px 7px}.step strong{font-size:14px;margin:10px 8px 4px}.step p{margin:0 8px 12px}.cv .l,.cv .r{padding:19px}.slide:not(.cover){padding:20px}}
+@media(max-width:820px){.cv{grid-template-columns:1fr}.cv .r{display:flex;gap:24px;justify-content:space-between}.cv .r .st{flex:1;gap:10px}.cv .r:before{display:none}.seq{grid-template-columns:1fr;gap:19px}.step{display:grid;grid-template-columns:145px 128px 1fr;align-items:center}.step h3{align-self:stretch;padding:12px;gap:8px}.step svg{top:auto;bottom:-19px;right:calc(50% - 8px);transform:rotate(90deg);height:18px;width:16px}.step strong,.step p{margin:9px 10px}.road .rd .hd{margin:0}.examples{gap:14px}.sh .tagr{display:none}}
+@media(max-width:680px){.examples{grid-template-columns:1fr}.cv .r{display:none}.sh h2 small{display:none}.page{margin:12px auto;padding:0 10px}.slide:not(.cover){padding:17px 14px}.step{grid-template-columns:1fr auto}.step h3{padding:8px 11px;font-size:15px;background:none;color:var(--g1)}.step h3 span{color:var(--g2)}.step strong{font-size:13px;margin:7px 11px;color:var(--g2)}.step p{grid-column:1/-1;margin:0 11px 10px}.quick{gap:14px;font-size:13px}.sh{margin-bottom:14px}.cover .l{padding:19px 15px}.cv h1{font-size:27px}.src{font-size:12px}.copy{padding:12px}.loopband{font-size:13px}.sh h2{font-size:19px}.sh h2:before{width:9px}.guide{font-size:13px}.cv .sub{font-size:13px}}
+@media(max-width:600px){#evidence .stack td{display:grid;grid-template-columns:87px minmax(0,1fr);padding:3px 5px;gap:0 5px}#evidence .stack td::before{grid-column:1;grid-row:1/3;margin:0;width:auto;float:none}#evidence .stack td>*{grid-column:2}#evidence .stack tr{border-bottom:1px solid var(--line);padding:8px 0}.cell-note{font-size:11.5px}}
+</style><style>.shell{max-width:1440px;margin:20px auto;display:grid;grid-template-columns:228px minmax(0,1fr);gap:19px;align-items:start;padding:0 20px}.page{width:100%;padding:0;margin:0;max-width:none}.rail{position:sticky;top:20px;background:#fff;box-shadow:0 2px 10px rgba(31,90,46,.08);z-index:10;max-height:calc(100vh - 40px);overflow:auto}.railhead{padding:21px 16px 19px;background:var(--g1);color:white}.railhead span{display:block;font:700 10px Montserrat,sans-serif;letter-spacing:1px;color:#d5efb4}.railhead b{display:block;font-size:19px;margin-top:4px}#navlist a{display:grid;grid-template-columns:24px 1fr;gap:7px;padding:16px 12px;text-decoration:none;border-bottom:1px solid #e1ebdb;color:#233c28;border-left:4px solid transparent}#navlist a:last-child{border-bottom:none}#navlist a:hover{background:var(--g6)}#navlist a[aria-current]{color:var(--g1);background:var(--g5);border-left-color:var(--g2)}.idx{font:700 12px/24px Montserrat,sans-serif;color:var(--g2)}#navlist b{font-size:15px;display:block}#navlist small{display:block;color:#4b624e;font-size:12px;margin-top:3px;line-height:1.5}.toggle{display:none}#navlist a:focus-visible{outline-offset:-3px}.cv .r::before{right:0;bottom:-18px}.cv .r{overflow:hidden;isolation:isolate}.cv .r:before{z-index:-1}.slide{scroll-margin-top:2px}.step svg{pointer-events:none}.step h3{line-height:1.5}.step p{line-height:1.55}.cv .l{align-self:center}.cv .sub{max-width:40ch}.st .c{font-size:15px}.mobile-only{display:none}
+@media(min-width:1001px) and (max-width:1260px){.shell{grid-template-columns:196px 1fr;gap:13px;padding:0 12px}.seq{gap:18px}.step svg{width:14px;right:-17px}.step h3{font-size:14px;gap:4px;padding:10px 6px}.step strong{font-size:13px;margin:10px 7px 4px}.step p{margin:0 7px 12px}.slide:not(.cover){padding:18px}.cv .l,.cv .r{padding:20px}.st{gap:10px}#navlist a{padding:13px 8px;gap:3px}.sh .tagr{display:none}}
+@media(max-width:1000px){.shell{display:block;margin:0;padding:0 12px}.rail{top:0;overflow:visible;max-height:none;margin-bottom:12px}.railhead{display:none}.toggle{display:flex;align-items:center;justify-content:space-between;background:var(--g1);color:#fff;width:100%;font:500 15px 'Noto Sans KR',sans-serif;padding:13px 17px;border:none;cursor:pointer}.mark{height:9px;width:9px;border-bottom:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin:0 4px 4px}.toggle[aria-expanded=true] .mark{transform:rotate(225deg);margin-top:6px}.rail:not(.opened) #navlist{display:none}#navlist{position:absolute;top:100%;left:0;width:min(360px,100%);background:white;box-shadow:0 8px 18px #1f5a2e26;max-height:calc(100dvh - 64px);overflow:auto}#navlist a{padding:10px 14px}html{scroll-padding-top:61px}.cv .sub{max-width:none}}
+@media print{.rail{display:none}.shell{display:block;padding:0}}</style></head><body><div class="shell"><aside class="rail"><button class="toggle" aria-expanded="false" aria-controls="navlist"><span>목차 · <b id="here">운영 개요</b></span><span class="mark" aria-hidden="true"></span></button><div class="railhead"><span>BEAUTY BLOSSOM</span><b>Reddit 운영 전략</b></div><nav id="navlist" aria-label="슬라이드 목차"><a href="#top" aria-current="location"><span class="idx">01</span><span><b>운영 개요</b><small>어떤 글을 얼마나 자주 쓸지</small></span></a><a href="#flow" ><span class="idx">02</span><span><b>실행 순서</b><small>계정 생성부터 두 번째 글까지</small></span></a><a href="#examples" ><span class="idx">03</span><span><b>영문 예시 4건</b><small>소개글·정보글·댓글 문안</small></span></a><a href="#rules" ><span class="idx">04</span><span><b>채널별 기준</b><small>게시 간격과 AMA 신청 조건</small></span></a><a href="#evidence" ><span class="idx">05</span><span><b>타원 사례</b><small>3개 병원 원문과 댓글 수</small></span></a></nav></aside><main class="page"><section class="slide cover" id="top"><div class="cv"><div class="l"><span class="pill">뷰티블라썸 · 해외마케팅</span><h1>Reddit 운영 전략</h1><p class="sub">r/KoreaSeoulBeauty에 병원을 소개한 뒤 여행 일정과 시술 선택을 주제로 영문 정보글을 주 1편씩 올리는 안입니다.</p></div><div class="r"><div class="st"><div class="c">1×</div><div><b>소개글은 한 번만</b><span>r/KoreaSeoulBeauty에 올린 뒤 프로필에 고정</span></div></div><div class="st"><div class="c">5–7</div><div><b>정보글은 본문 5~7줄</b><span>첫 주제는 귀국 전날 시술 일정입니다.</span></div></div></div></div></section>
+<section class="slide" id="flow"><div class="sh"><h2>계정 생성부터 두 번째 정보글까지 <small>WORKFLOW</small></h2><div class="tagr">BEAUTY BLOSSOM<span>REDDIT STRATEGY REPORT</span></div></div><div class="seq"><div class="step"><h3><span>01</span>계정 생성</h3><strong>프로필 2줄</strong><p>병원명과 운영 담당을 밝히고 WhatsApp을 연결합니다.</p><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h19M14 5l7 7-7 7"/></svg></div><div class="step"><h3><span>02</span>소개글 고정</h3><strong>1회 · 3줄</strong><p>누가 답하는지, 어떤 질문을 받는지 소개합니다.</p><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h19M14 5l7 7-7 7"/></svg></div><div class="step"><h3><span>03</span>첫 정보글</h3><strong>주 1편 · 5~7줄</strong><p>귀국일이 촉박한 여행객을 위한 질문 목록으로 시작합니다.</p><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h19M14 5l7 7-7 7"/></svg></div><div class="step"><h3><span>04</span>댓글 답변</h3><strong>질문당 2~3줄</strong><p>첫 문장에 답을 쓰고, 확인할 사항 하나를 덧붙입니다.</p><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h19M14 5l7 7-7 7"/></svg></div><div class="step"><h3><span>05</span>다음 정보글</h3><strong>반복 질문 1개</strong><p>댓글에서 같은 질문이 나오면 다음 주 비교글로 다룹니다.</p></div></div><div class="loopband"><b>게시 절차</b>　담당자 작성 → 원장님 영문 최종본 승인 → 업무폰 게시 → 공개 링크 확인</div><p class="src"><b>별도 진행 · 공개 질의응답(AMA)</b>　r/KoreaTravelBeauty 병원 등록 → 답변 계정·희망일을 운영진에게 전달 → 사전 검토 → 약속한 시간에 질문 응대</p></section>
+<section class="slide" id="examples"><div class="sh"><h2>영문 게시글과 댓글 예시 <small>POST EXAMPLES</small></h2><div class="tagr">BEAUTY BLOSSOM<span>REDDIT STRATEGY REPORT</span></div></div><p class="guide">r/KoreaSeoulBeauty용 영문 예시입니다. 제목을 뺀 본문 기준입니다. AI 초안 사용과 표시 방식은 운영진에게 먼저 확인합니다.</p><div class="examples"><article class="example"><h3>소개글<span>본문 3줄</span></h3><div class="copy"><small>병원 소개와 답변 범위</small><h4 lang="en">Hello from Beauty Blossom Clinic in Hongdae, Seoul</h4><div class="bodylines" lang="en"><p>We’re the clinic team, and we manage this account.</p><p>Our doctor reviews the medical information we share here.</p><p>What’s been hardest to plan about getting a skin treatment in Seoul?</p></div></div></article><article class="example"><h3>첫 정보글<span>본문 5줄</span></h3><div class="copy"><small>귀국 전날 시술을 고민하는 여행객에게</small><h4 lang="en">Flying home on Friday? Three questions to ask before booking a Thursday treatment</h4><div class="bodylines" lang="en"><p>A free afternoon on Thursday can look like the perfect time for an appointment.</p><p>Before you book, ask the clinic:</p><p>1. What might I still notice on the flight home?</p><p>2. If I need a follow-up, can someone see me before I leave?</p><p>3. Who should I contact if something changes once I’m home?</p></div></div></article><article class="example"><h3>후속 댓글<span>본문 2줄</span></h3><div class="copy"><small>“금요일 아침 비행기인데 목요일에 받아도 될까요?”</small><h4 lang="en">“My flight leaves Friday morning. Is Thursday too late?”</h4><div class="bodylines" lang="en"><p>It depends on the procedure and whether you’ll need a follow-up.</p><p>Tell the clinic what time you leave for the airport and ask when they could see you again if needed.</p></div></div></article><article class="example"><h3>다음 정보글<span>본문 5줄</span></h3><div class="copy"><small>리프팅 장비를 고르기 전 확인할 점</small><h4 lang="en">Ultherapy, Thermage or Sofwave? What to ask when you get three different quotes</h4><div class="bodylines" lang="en"><p>If three clinics suggest three different devices, start with one question:</p><p>“What exactly are you trying to improve in my case?”</p><p>Then ask which area the quote covers and what it leaves out.</p><p>Ask what change you’re unlikely to see, even if the treatment goes well.</p><p>You might be comparing three different goals, not just three prices.</p></div></div></article></div></section>
+<section class="slide" id="rules"><div class="sh"><h2>채널별 게시 기준 <small>CHANNELS</small></h2><div class="tagr">BEAUTY BLOSSOM<span>REDDIT STRATEGY REPORT</span></div></div><div class="road"><div class="rd"><div class="hd"><b>r/KoreaSeoulBeauty</b></div><div class="bd"><p>소개글 1회 후 정보글은 <b>5일에 최대 1편</b>입니다. 주 1편은 저희 운영안입니다.</p><p>정보글에는 병원명이나 DM 유도 문구를 넣지 않습니다. 다른 커뮤니티 글을 재게시하지 않습니다.</p></div></div><div class="rd"><div class="hd"><b>r/KoreaTravelBeauty</b></div><div class="bd"><p>일반 글 대신 지정 질문 게시판과 운영진이 검토한 AMA에 참여합니다.</p><p><b>AI 생성 글은 금지</b>입니다. 위 예시를 옮기지 않고 사람이 직접 작성합니다.</p></div></div><div class="rd"><div class="hd"><b>문의와 후속 관리</b></div><div class="bd"><p>공개 댓글에서 사진 진단·약 처방·가격 상담은 하지 않습니다. 연락처는 프로필 WhatsApp 한 곳에 둡니다.</p><p>게시 7일 뒤 <b>후속 질문·신규 문의·예약</b>을 따로 집계합니다.</p></div></div></div><p class="src">r/KoreanBeauty는 홍보·의료 조언 제한이 있어 운영진 확인 전까지 관찰만 합니다. <a href="https://www.reddit.com/r/KoreanBeauty/about/" target="_blank" rel="noopener noreferrer">KoreanBeauty 규칙</a></p><p class="src"><a href="https://www.reddit.com/r/KoreaTravelBeauty/comments/1x416so/clinic_or_salon_start_here/" target="_blank" rel="noopener noreferrer">KoreaTravelBeauty 병원 안내</a> · <a href="https://www.reddit.com/r/KoreaSeoulBeauty/comments/1lgo0e0/posting_rules_for_guides_translators_clinics/" target="_blank" rel="noopener noreferrer">KoreaSeoulBeauty 게시 규칙</a></p></section>
+<section class="slide" id="evidence"><div class="sh"><h2>타원 3곳의 게시물 6건 <small>BENCHMARK</small></h2><div class="tagr">BEAUTY BLOSSOM<span>REDDIT STRATEGY REPORT</span></div></div><p class="guide">웰스는 답변 기간을 명시했고, 보스는 장비별 차이를 표로 정리했습니다. 도브의 ‘짧은 여행 중 시술’ 주제를 첫 정보글에 반영했습니다.</p><table class="stack"><thead><tr><th>병원 · 계정</th><th>원문 · 게시일(KST)</th><th>서브 · 유형</th><th>점수 / 댓글</th></tr></thead><tbody><tr><td data-l="병원 · 계정">웰스<small class="cell-note">u/WELLS-Dermatology</small></td><td data-l="게시일(KST)"><a href="https://www.reddit.com/r/KoreanBeauty/comments/1ybihug/im_dr_jung_won_choi_a_boardcertified/" target="_blank" rel="noopener noreferrer">써마지·탈모·성분 질문 AMA</a><small class="cell-note">2026-12-03</small></td><td data-l="서브 · 유형">r/KoreanBeauty<small class="cell-note">AMA</small></td><td data-l="점수 / 댓글">165 / 187</td></tr><tr><td data-l="병원 · 계정">보스(VOS)<small class="cell-note">u/VOS-Dermatology</small></td><td data-l="게시일(KST)"><a href="https://www.reddit.com/r/KoreanBeauty/comments/1xp4r4n/im_dr_hongseok_kim_a_boardcertified_dermatologist/" target="_blank" rel="noopener noreferrer">스킨부스터·리프팅·결절 AMA</a><small class="cell-note">2026-11-06</small></td><td data-l="서브 · 유형">r/KoreanBeauty<small class="cell-note">AMA</small></td><td data-l="점수 / 댓글">163 / 149</td></tr><tr><td data-l="병원 · 계정">보스(VOS)<small class="cell-note">u/VOS-Dermatology</small></td><td data-l="게시일(KST)"><a href="https://www.reddit.com/r/KoreanBeauty/comments/1xu8iis/pdrn_serum_vs_rejuran_injections_a_dermatologists/" target="_blank" rel="noopener noreferrer">PDRN 화장품 vs 리쥬란</a><small class="cell-note">2026-11-12</small></td><td data-l="서브 · 유형">r/KoreanBeauty<small class="cell-note">정보글</small></td><td data-l="점수 / 댓글">116 / 36</td></tr><tr><td data-l="병원 · 계정">보스(VOS)<small class="cell-note">u/VOS-Dermatology</small></td><td data-l="게시일(KST)"><a href="https://www.reddit.com/r/KoreanBeauty/comments/1xxi9n4/ultherapy_thermage_or_sofwave_in_korea_a_seoul/" target="_blank" rel="noopener noreferrer">울쎄라·써마지·소프웨이브 비교</a><small class="cell-note">2026-11-16</small></td><td data-l="서브 · 유형">r/KoreanBeauty<small class="cell-note">정보글</small></td><td data-l="점수 / 댓글">95 / 38</td></tr><tr><td data-l="병원 · 계정">도브<small class="cell-note">u/DoveClinic_Seoul</small></td><td data-l="게시일(KST)"><a href="https://www.reddit.com/r/KoreaTravelBeauty/comments/1xlm4tc/im_dr_kim_from_dove_clinic_in_sinsa_seoul_ask_me/" target="_blank" rel="noopener noreferrer">여행 중 시술·회복·과잉시술 AMA</a><small class="cell-note">2026-11-02</small></td><td data-l="서브 · 유형">r/KoreaTravelBeauty<small class="cell-note">AMA</small></td><td data-l="점수 / 댓글">60 / 124</td></tr><tr><td data-l="병원 · 계정">웰스<small class="cell-note">u/WELLS-Dermatology</small></td><td data-l="게시일(KST)"><a href="https://www.reddit.com/r/KoreaTravelBeauty/comments/1yb0esa/im_dr_jung_won_choi_a_dermatologist_at_wells/" target="_blank" rel="noopener noreferrer">써마지·두피 질문 AMA</a><small class="cell-note">2026-12-02</small></td><td data-l="서브 · 유형">r/KoreaTravelBeauty<small class="cell-note">AMA</small></td><td data-l="점수 / 댓글">34 / 43</td></tr></tbody></table><p class="src">2026.12.14 원문 기준입니다. 6건 중 4건이 AMA이며, 댓글에는 병원 답글도 포함됩니다. 원문에서 문의·예약 수는 확인할 수 없습니다.</p></section></main></div><script>(()=>{const rail=document.querySelector('.rail'),btn=rail.querySelector('button'),links=Array.from(rail.querySelectorAll('a')),targets=links.map(a=>document.querySelector(a.hash));const set=open=>{rail.classList.toggle('opened',open);btn.setAttribute('aria-expanded',String(open))};let last=-1;function update(){let k=0;const point=matchMedia('(max-width:1000px)').matches?90:55;targets.forEach((el,i)=>{if(el.getBoundingClientRect().top<=point)k=i});if(scrollY+innerHeight>=document.documentElement.scrollHeight-3){const chosen=targets.findIndex(el=>'#'+el.id===location.hash);k=chosen>=0&&targets[chosen].getBoundingClientRect().top>=0?chosen:targets.length-1;}if(k===last)return;last=k;links.forEach((a,i)=>i===k?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));document.getElementById('here').textContent=links[k].querySelector('b').textContent}btn.addEventListener('click',()=>set(!rail.classList.contains('opened')));links.forEach(a=>a.addEventListener('click',()=>set(false)));document.addEventListener('click',e=>{if(!rail.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&rail.classList.contains('opened')){set(false);btn.focus()}});addEventListener('scroll',update,{passive:true});addEventListener('resize',update);addEventListener('load',update);addEventListener('hashchange',update);update()})();</script></body></html>
